@@ -88,5 +88,87 @@
   ],
   "publish_at": "2026-11-29T15:45:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-11-29-14",
+  "type": "story",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-11-29/14-story.jpg"
+  ],
+  "publish_at": "2026-11-29T16:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-11-29-11",
+  "type": "carousel",
+  "caption": "Azərbaycanda avtomobil utilizasiyası proqramı: 2024-cü ilin oktyabrından 42 431 köhnə maşın təhvil verilib 🚗\n\nSahiblər birdəfəlik ödəniş və ya yerli istehsal yeni maşına güzəşt alır: 2 225 avtomobil güzəştlə satılıb, 1,3 mln manatdan çox pul ödənilib. Müraciət nvu.gov.az portalından başlayır, utilizatorlar Bakı, Abşeron, Sumqayıt və Gəncədədir. Proqram könüllüdür.\n\nKöhnə maşınınızı utilizasiyaya verərdiniz? 👇\n\nMənbə: Oxu.az, Ain.az (Kaspi, Avtosfer, \"Təmiz Şəhər\" ASC)\nFotolar: Gareth James, Paul Goyette, Philip Jeffrey (CC BY-SA 2.0); Riley (CC BY 2.0) / Wikimedia Commons\n\n#azərbaycan #avtomobil #utilizasiya #təmizşəhər",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-11-29/11-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-11-29/11-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-11-29/11-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-11-29/11-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-11-29/11-5.jpg"
+  ],
+  "publish_at": "2026-11-29T17:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-11-29-15",
+  "type": "story",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-11-29/15-story.jpg"
+  ],
+  "publish_at": "2026-11-29T18:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-11-29-12",
+  "type": "carousel",
+  "caption": "İpoteka hesabı: Azərbaycanda 100 min manat krediti 8% faizlə 25 ilə götürən təxminən 232 min manat ödəyir 🏠\n\nBu, ayda 772 manata yaxındır. 15 illik kreditdə aylıq ödəniş 956 manat olsa da, ümumi məbləğ 172 min manata enir. Ekspert aylıq ödənişin ailə gəlirinin 30-35%-ni keçməməsini məsləhət görür.\n\nSiz uzun, yoxsa qısa müddətli ipotekanı seçərdiniz? 👇\n\nMənbə: Ain.az (Yeni Sabah); hesablama: PİKSEL\nFotolar: Rudy Cano, Dan Lundberg (CC BY-SA 2.0); advokatsmart.no (CC BY 2.0); Mc681 (CC BY-SA 4.0) / Wikimedia Commons\n\n#azərbaycan #ipoteka #mənzil #kredit",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-11-29/12-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-11-29/12-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-11-29/12-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-11-29/12-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-11-29/12-5.jpg"
+  ],
+  "publish_at": "2026-11-29T19:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-11-29-11r",
+  "type": "reel",
+  "caption": "Video | Azərbaycanda avtomobil utilizasiyası proqramı: 2024-cü ilin oktyabrından 42 431 köhnə maşın təhvil verilib 🚗\n\n• 42 431 maşın utilizasiyada\n• 2 225 yeni maşın güzəştlə\n• 1,3 mln ₼ birdəfəlik ödəniş\n\nƏtraflı: profildəki karuselə bax. Yadda saxla və paylaş.\n\nMənbə: Oxu.az, Ain.az (Kaspi, Avtosfer, \"Təmiz Şəhər\" ASC)\nFotolar: Gareth James, Paul Goyette, Philip Jeffrey (CC BY-SA 2.0); Riley (CC BY 2.0) / Wikimedia Commons\n\n#azərbaycan #avtomobil #utilizasiya #təmizşəhər",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-11-29/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-11-29/11-reel.jpg",
+  "publish_at": "2026-11-29T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-11-29-13",
+  "type": "carousel",
+  "caption": "🚗 Mercedes-Benz Almaniyada könüllü işdənçıxma proqramını dekabrın 1-dən yenidən açır: Handelsblatt-ın hesablamasına görə bəzi mühəndislər 422 min avroyadək kompensasiya ala bilər.\n\nTəklif istehsaldan kənar 30 mindən çox əməkdaşı əhatə edir və 2027-ci il sentyabrın sonunadək qüvvədədir. Sazişə görə şirkət 2034-cü ilədək məcburi ixtisar edə bilmir. Əvvəlki proqramda 5 500-ə yaxın işçi ayrılmışdı.\n\nSiz belə təklifə görə sevdiyiniz işdən ayrılardınız? 👇\n\nMənbə: Oxu.az, Handelsblatt, 1news.az\nFotolar: Jörg Zägel (CC BY-SA 3.0); www.Pixel.la Free Stock Photos, Bericht (CC0); Marek Ślusarczyk (Tupungato) Photo portfolio (CC BY 3.0) / Wikimedia Commons\n\n#dünya #mercedesbenz #almaniya #işyerləri #avtosənaye",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-11-29/13-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-11-29/13-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-11-29/13-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-11-29/13-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-11-29/13-5.jpg"
+  ],
+  "publish_at": "2026-11-29T21:45:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-11-29-16",
+  "type": "story",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-11-29/16-story.jpg"
+  ],
+  "publish_at": "2026-11-29T22:15:00+04:00",
+  "status": "pending"
  }
 ]
