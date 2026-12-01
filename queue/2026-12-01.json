@@ -84,5 +84,87 @@
   ],
   "publish_at": "2026-12-01T15:45:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-01-14",
+  "type": "story",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-01/14-story.jpg"
+  ],
+  "publish_at": "2026-12-01T16:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-01-11",
+  "type": "carousel",
+  "caption": "Magistral su xəttində qəza səbəbindən Bakının Qaradağ və Səbail rayonlarında 14 ərazidə su kəsilib 🚰\n\nSəngəçal, Lökbatan, Şanqar, Sahil, Bibiheybət, Şıxov və digər qəsəbələrdə su verilişi dayandırılıb. İri Şəhərlərin Su Təchizatı bildirir ki, su dekabrın 2-də gün ərzində mərhələlərlə bərpa olunacaq.\n\nSizin ərazidə su artıq gəlibmi? 👇\n\nMənbə: Oxu.az, Ain.az (Teleqraf), APA, Trend, İri Şəhərlərin Su Təchizatı\nFotolar: Roy Googin (CC BY-SA 3.0); Wistula, Diego Delso (CC BY-SA 4.0); Mbrickn (CC BY 4.0) / Wikimedia Commons\n\n#azərbaycan #bakı #sukəsintisi #qaradağ #səbail",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-01/11-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-01/11-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-01/11-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-01/11-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-01/11-5.jpg"
+  ],
+  "publish_at": "2026-12-01T17:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-01-15",
+  "type": "story",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-01/15-story.jpg"
+  ],
+  "publish_at": "2026-12-01T18:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-01-12",
+  "type": "carousel",
+  "caption": "Azərbaycan Mərkəzi Bankı BƏƏ-nin Jisr rəqəmsal ödəniş platformasına qoşuldu, ilk ödəniş 1 mln rəqəmsal dirhəm (≈461,5 min manat) oldu 💸\n\nPlatforma ölkələrarası köçürmələri mərkəzi bankların rəqəmsal valyutaları ilə edir. İlk əməliyyatı Azər Türk Bank keçirib. AMB vurğulayır ki, layihə çərçivəsində rəqəmsal manat buraxılmır, banklar rəqəmsal dirhəmdən istifadə edəcək.\n\nSizcə, rəqəmsal valyutalar adi köçürmələri əvəz edəcəkmi? 👇\n\nMənbə: Ain.az, APA, Trend, Azərbaycan Mərkəzi Bankı\nFotolar: FritzDaCat, Imre Solt (CC BY-SA 3.0); VulcanSphere (CC BY 4.0); 彭嘉傑 (CC BY-SA 4.0) / Wikimedia Commons\n\n#azərbaycan #mərkəzibank #jisr #rəqəmsalvalyuta #bəə",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-01/12-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-01/12-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-01/12-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-01/12-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-01/12-5.jpg"
+  ],
+  "publish_at": "2026-12-01T19:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-01-11r",
+  "type": "reel",
+  "caption": "Video | Magistral su xəttində qəza səbəbindən Bakının Qaradağ və Səbail rayonlarında 14 ərazidə su kəsilib 🚰\n\n• Bakıda 14 ərazi susuz\n• Qaradağ: 11 qəsəbə\n• Bərpa: 2 dekabr, mərhələli\n\nƏtraflı: profildəki karuselə bax. Yadda saxla və paylaş.\n\nMənbə: Oxu.az, Ain.az (Teleqraf), APA, Trend, İri Şəhərlərin Su Təchizatı\nFotolar: Roy Googin (CC BY-SA 3.0); Wistula, Diego Delso (CC BY-SA 4.0); Mbrickn (CC BY 4.0) / Wikimedia Commons\n\n#azərbaycan #bakı #sukəsintisi #qaradağ #səbail",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-01/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-01/11-reel.jpg",
+  "publish_at": "2026-12-01T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-01-13",
+  "type": "carousel",
+  "caption": "ETH Zürix universiteti peyklər üçün sıxlaşdırılmış ağacı 6 ay Beynəlxalq Kosmik Stansiyanın çölündə sınayacaq 🛰️\n\nArboSat nümunələri 29 noyabrda NASA-nın Cygnus XL yük missiyası ilə yola düşüb. Hazırda orbitdə təxminən 17 min aktiv peyk var. Alimlər yanan alüminium peyklərin ozon təbəqəsinə təsirini araşdırır, ağac isə bu problemə alternativ ola bilər. Nəticələr 2027-ci ilin yayında məlum olacaq.\n\nAğacdan peykə inanardınız? 👇\n\nMənbə: ETH Zürix, Phys.org, NASA\nFotolar: NASA/JSC, NASA/JPL (Public domain); NASA/Goddard Space Flight Center (CC BY 2.0) / Wikimedia Commons\n\n#dünya #kosmos #peyk #ethzürix #xks",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-01/13-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-01/13-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-01/13-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-01/13-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-01/13-5.jpg"
+  ],
+  "publish_at": "2026-12-01T21:45:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-01-16",
+  "type": "story",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-01/16-story.jpg"
+  ],
+  "publish_at": "2026-12-01T22:15:00+04:00",
+  "status": "pending"
  }
 ]
