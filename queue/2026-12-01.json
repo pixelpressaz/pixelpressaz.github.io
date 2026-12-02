@@ -131,7 +131,9 @@
    "https://pixelpressaz.github.io/ig/2026-12-01/15-story.jpg"
   ],
   "publish_at": "2026-12-01T18:30:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "18082468655410279",
+  "published_at": "2026-12-02T04:09:36+04:00"
  },
  {
   "id": "2026-12-01-12",
