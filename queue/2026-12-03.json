@@ -79,7 +79,7 @@
    "https://pixelpressaz.github.io/ig/2026-12-03/03-5.jpg"
   ],
   "publish_at": "2026-12-03T14:30:00+04:00",
-  "status": "pending"
+  "status": "skipped_duplicate"
  },
  {
   "id": "2026-12-03-06",
@@ -89,7 +89,9 @@
    "https://pixelpressaz.github.io/ig/2026-12-03/06-story.jpg"
   ],
   "publish_at": "2026-12-03T15:45:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "17916817692664432",
+  "published_at": "2026-12-04T07:59:24+04:00"
  },
  {
   "id": "2026-12-03-14",
