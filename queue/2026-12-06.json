@@ -80,5 +80,87 @@
   ],
   "publish_at": "2026-12-06T15:45:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-06-14",
+  "type": "story",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-06/14-story.jpg"
+  ],
+  "publish_at": "2026-12-06T16:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-06-11",
+  "type": "carousel",
+  "caption": "Bakı və Abşeronda yağıntı 29 mm-ə çatıb – bu, dekabr üçün aylıq normanın 98%-i deməkdir 🌧️\n\nMilli Hidrometeorologiya Xidmətinin 6 dekabr məlumatına görə, səhər paytaxtda yağış sulu qara çevrilib, dağlıq rayonlarda qar örtüyü Zaqatalada 38 sm-ə çatıb. Külək Bakıda 19 m/s-yə qədər güclənib. Bazar ertəsi Bakıda 7-10 dərəcə isti, dağlarda isə 10 dərəcəyədək şaxta gözlənilir.\n\nSizin ərazidə yağış nə qədər problem yaradıb? 👇\n\nMənbə: Oxu.az, Ain.az (Baku.ws), APA, Qafqazinfo, Milli Hidrometeorologiya Xidməti\nFotolar: Andreas Gehret (CC BY 2.0); Mark Ahsmann (CC BY-SA 3.0); NASA/JSC (Public domain); Robert Lawton (CC BY-SA 2.5) / Wikimedia Commons\n\n#azərbaycan #hava #bakı #qar #yağış",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-06/11-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-06/11-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-06/11-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-06/11-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-06/11-5.jpg"
+  ],
+  "publish_at": "2026-12-06T17:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-06-15",
+  "type": "story",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-06/15-story.jpg"
+  ],
+  "publish_at": "2026-12-06T18:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-06-12",
+  "type": "carousel",
+  "caption": "Azərbaycanda tikinti-quraşdırma işlərinin qiyməti 2026-cı ilin III rübündə illik 1,3% artıb 🏗️\n\nDövlət Statistika Komitəsinin məlumatına görə, sosial təyinatlı binaların tikintisi 1,5%, yaşayış evlərininki 1% bahalaşıb. Bakıda bu göstəricilər 1,7% və 1,1% olub. Materiallardan taxtanın bir kubmetri oktyabrda 368 manata yüksəlib.\n\nSizcə, bu artım mənzil qiymətlərinə təsir edəcək? 👇\n\nMənbə: Ain.az (News365), Aqreqator.az (Bakupost), Dövlət Statistika Komitəsi\nFotolar: Eli Beckman, Golden, Homonihilis (CC BY-SA 4.0); David Bremner (CC BY-SA 2.0) / Wikimedia Commons\n\n#azərbaycan #tikinti #inşaat #qiymətlər #bakı",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-06/12-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-06/12-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-06/12-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-06/12-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-06/12-5.jpg"
+  ],
+  "publish_at": "2026-12-06T19:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-06-11r",
+  "type": "reel",
+  "caption": "Video | Bakı və Abşeronda yağıntı 29 mm-ə çatıb – bu, dekabr üçün aylıq normanın 98%-i deməkdir 🌧️\n\n• Bakıda yağıntı: 29 mm\n• Aylıq normanın 98%-i\n• Zaqatalada qar: 38 sm\n\nƏtraflı: profildəki karuselə bax. Yadda saxla və paylaş.\n\nMənbə: Oxu.az, Ain.az (Baku.ws), APA, Qafqazinfo, Milli Hidrometeorologiya Xidməti\nFotolar: Andreas Gehret (CC BY 2.0); Mark Ahsmann (CC BY-SA 3.0); NASA/JSC (Public domain); Robert Lawton (CC BY-SA 2.5) / Wikimedia Commons\n\n#azərbaycan #hava #bakı #qar #yağış",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-06/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-06/11-reel.jpg",
+  "publish_at": "2026-12-06T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-06-13",
+  "type": "carousel",
+  "caption": "YouTube 4 dekabrda tam süni intellektlə yaradılmış mahnıları 150 mln-dan çox abunəçinin ödənişindən yaranan qonorar fondundan çıxardı 🎧\n\nBelə treklər reklamdan qazanmağa davam edə bilər, amma abunəlik pulu insan ifaçılara qalacaq. Platforma həm də müğənnilərin səsini təqlid edən SI-yükləmələri tapan alət və SI-etiketləri tətbiq edir. Deezer-də gündə ~90 min tam SI-trek yüklənir.\n\nSiz SI ilə yaradılmış mahnı dinləyirsiniz? 👇\n\nMənbə: Oxu.az, YouTube Blog, Axios, Android Headlines, Deezer\nFotolar: cliff1066, Josephenus P. Riley (CC BY 2.0); Zvsmedia, 彭嘉傑 (CC BY-SA 4.0) / Wikimedia Commons\n\n#dünya #youtube #youtubemusic #süniintellekt",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-06/13-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-06/13-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-06/13-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-06/13-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-06/13-5.jpg"
+  ],
+  "publish_at": "2026-12-06T21:45:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-06-16",
+  "type": "story",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-06/16-story.jpg"
+  ],
+  "publish_at": "2026-12-06T22:15:00+04:00",
+  "status": "pending"
  }
 ]
