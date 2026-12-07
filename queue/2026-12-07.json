@@ -80,5 +80,87 @@
   ],
   "publish_at": "2026-12-07T15:45:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-07-14",
+  "type": "story",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-07/14-story.jpg"
+  ],
+  "publish_at": "2026-12-07T16:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-07-11",
+  "type": "carousel",
+  "caption": "💶 Avronun manata qarşı rəsmi məzənnəsi 7 dekabrda 1,8392 manata enib: bu, ilin əvvəlindəki 2,0022 manatdan təxminən 8% aşağıdır.\n\n1000 avro indi yanvardakından 163 manat ucuz başa gəlir. Mərkəzi Bank bunu avronun dollara qarşı zəifləməsi ilə izah edir və kursun hər iki tərəfə dəyişə biləcəyini qeyd edir. Türk lirəsi isə il ərzində ~16% ucuzlaşıb.\n\nAvro ilə nəyə xərcləyirsiniz: səfər, təhsil, yoxsa onlayn alış? 👇\n\nMənbə: Trend (AMB), Mərkəzi Bank (cbar.az)\nFotolar: Bericht, Anonimski (CC0); Mc681 (CC BY-SA 4.0); Anis Eka (CC BY 2.0) / Wikimedia Commons\n\n#azərbaycan #avro #manat #məzənnə #mərkəzibank",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-07/11-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-07/11-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-07/11-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-07/11-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-07/11-5.jpg"
+  ],
+  "publish_at": "2026-12-07T17:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-07-15",
+  "type": "story",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-07/15-story.jpg"
+  ],
+  "publish_at": "2026-12-07T18:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-07-12",
+  "type": "carousel",
+  "caption": "🤖 Dövlət Gömrük Komitəsi rəsmiləşdirmədə süni intellekt əsaslı E-İnspektor və data əsaslı Dəqiq platformalarını tətbiq etməyə hazırlaşır, açıqlama Bakıda IV Gömrük-Biznes Forumunda verilib.\n\nMəqsəd yoxlamaları sürətləndirmək və fiziki təması azaltmaqdır. Forumda ilin sonunadək tranzit yüklərin 14,5 mln tonu ötəcəyi də bildirilib.\n\nGömrükdə süni intellekt sizcə prosesi sürətləndirəcək? 👇\n\nMənbə: Aqreqator.az, APA, Trend\nFotolar: Bruno Corpet (Quoique), Arrorro (CC BY-SA 3.0); Marcus Wong Wongm (CC BY-SA 4.0); Alexis Lê-Quôc (CC BY-SA 2.0) / Wikimedia Commons\n\n#azərbaycan #gömrük #süniintellekt #tranzit #rəqəmsallaşma",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-07/12-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-07/12-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-07/12-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-07/12-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-07/12-5.jpg"
+  ],
+  "publish_at": "2026-12-07T19:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-07-11r",
+  "type": "reel",
+  "caption": "Video | 💶 Avronun manata qarşı rəsmi məzənnəsi 7 dekabrda 1,8392 manata enib: bu, ilin əvvəlindəki 2,0022 manatdan təxminən 8% aşağıdır.\n\n• Avro: 2,00 → 1,84 manat\n• 1000 avro 163 manat ucuz\n• Türk lirəsi: ~16% aşağı\n\nƏtraflı: profildəki karuselə bax. Yadda saxla və paylaş.\n\nMənbə: Trend (AMB), Mərkəzi Bank (cbar.az)\nFotolar: Bericht, Anonimski (CC0); Mc681 (CC BY-SA 4.0); Anis Eka (CC BY 2.0) / Wikimedia Commons\n\n#azərbaycan #avro #manat #məzənnə #mərkəzibank",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-07/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-07/11-reel.jpg",
+  "publish_at": "2026-12-07T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-07-13",
+  "type": "carousel",
+  "caption": "MH370 təyyarəsinin Hind okeanında axtarışı 12 il sonra, 6 dekabrda yenidən başladı: Ocean Infinity qalıqları tapsa, 70 mln $ alacaq ✈️\n\n2014-cü ildə 239 nəfərlə itən Boeing 777-ni Armada 86-05 gəmisi sualtı robotlarla axtarır. Müqavilə 30 iyun 2027-yə qədər qüvvədədir, nəticə olmasa şirkət heç nə almır.\n\nSizcə, aviasiyanın ən böyük sirri bu dəfə açılacaqmı? 👇\n\nMənbə: Oxu.az, Al Jazeera, Aviation A2Z\nFotolar: Jacklee., European Space Agency (CC BY-SA 3.0); Kabacchi (CC BY 2.0); FlyingToaster (CC BY 3.0) / Wikimedia Commons\n\n#dünya #mh370 #malaysiaairlines #hindokeanı #aviasiya",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-07/13-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-07/13-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-07/13-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-07/13-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-07/13-5.jpg"
+  ],
+  "publish_at": "2026-12-07T21:45:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-07-16",
+  "type": "story",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-07/16-story.jpg"
+  ],
+  "publish_at": "2026-12-07T22:15:00+04:00",
+  "status": "pending"
  }
 ]
