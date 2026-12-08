@@ -103,7 +103,9 @@
    "https://pixelpressaz.github.io/ig/2026-12-07/14-storyv2.jpg"
   ],
   "publish_at": "2026-12-07T16:30:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "17912108238329458",
+  "published_at": "2026-12-08T13:19:46+04:00"
  },
  {
   "id": "2026-12-07-11",
@@ -117,7 +119,9 @@
    "https://pixelpressaz.github.io/ig/2026-12-07/11-5v2.jpg"
   ],
   "publish_at": "2026-12-07T17:30:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "17920988397541014",
+  "published_at": "2026-12-08T13:20:18+04:00"
  },
  {
   "id": "2026-12-07-15",
@@ -127,7 +131,9 @@
    "https://pixelpressaz.github.io/ig/2026-12-07/15-storyv2.jpg"
   ],
   "publish_at": "2026-12-07T18:30:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "18123420100996732",
+  "published_at": "2026-12-08T13:20:32+04:00"
  },
  {
   "id": "2026-12-07-12",
