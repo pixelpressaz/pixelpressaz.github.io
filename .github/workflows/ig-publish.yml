@@ -47,11 +47,13 @@ jobs:
       - name: Commit queue changes
         if: always()
         run: |
+          git config user.name "ig-publish bot"
+          git config user.email "actions@users.noreply.github.com"
           git add -A queue ig
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git -c user.name="ig-publish bot" -c user.email="actions@users.noreply.github.com" commit -q -m "ig-publish: update queue"
+          git commit -q -m "ig-publish: update queue"
           for i in 1 2 3 4; do
-            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && exit 0
             sleep $((i*5))
           done
           exit 1
