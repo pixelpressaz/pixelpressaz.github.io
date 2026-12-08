@@ -11,7 +11,9 @@
    "https://pixelpressaz.github.io/ig/2026-12-07/01-5.jpg"
   ],
   "publish_at": "2026-12-07T09:00:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "17930695101441624",
+  "published_at": "2026-12-08T10:52:22+04:00"
  },
  {
   "id": "2026-12-07-04",
@@ -21,7 +23,9 @@
    "https://pixelpressaz.github.io/ig/2026-12-07/04-story.jpg"
   ],
   "publish_at": "2026-12-07T10:15:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "18113802347366347",
+  "published_at": "2026-12-08T10:52:37+04:00"
  },
  {
   "id": "2026-12-07-02",
