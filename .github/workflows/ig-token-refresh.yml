@@ -2,7 +2,7 @@ name: ig-token-refresh
 
 # Instagram-login tokens (IGAA...) live 60 days. This refreshes the token every
 # Monday and writes the new one back to the IG_ACCESS_TOKEN secret.
-# Needs repo secret GH_SECRETS_PAT: a fine-grained GitHub token for this repo
+# Optional repo secret GH_SECRETS_PAT (without it the job only warns and exits OK): a fine-grained GitHub token for this repo
 # with "Secrets: Read and write". The token is masked and never printed.
 
 on:
@@ -30,7 +30,7 @@ jobs:
             *) echo "IG_ACCESS_TOKEN is not an Instagram-login token; nothing to refresh"; exit 0 ;;
           esac
           if [ -z "$GH_TOKEN" ]; then
-            echo "::error::Secret GH_SECRETS_PAT is missing, cannot save the refreshed token"; exit 1
+            echo "::warning::GH_SECRETS_PAT not set: automatic refresh skipped. Renew IG_ACCESS_TOKEN by hand about every 50 days."; exit 0
           fi
           resp=$(curl -sS -G "https://graph.instagram.com/refresh_access_token" \
             --data-urlencode "grant_type=ig_refresh_token" \
