@@ -217,7 +217,8 @@ def main():
                     due.append((parse_t(it["publish_at"]), qf, i))
             elif it.get("status") == "pending" and parse_t(it["publish_at"]) <= now:
                 due.append((parse_t(it["publish_at"]), qf, i))
-    due.sort()
+    # Reels first among due posts, then oldest first (Dəli olsun D1-T6, 2026-12-08); nothing is dropped
+    due.sort(key=lambda d: (queues[d[1]][d[2]].get("type") != "reel", d[0]))
     print(f"{now.isoformat(timespec='minutes')} Baku: {len(due)} post(s) due, Graph {VER}, dry_run={DRY}")
     if not due:
         if not DRY:
