@@ -66,11 +66,24 @@ def find_user():
     """Return (base_url, ig_user_id)."""
     uid = os.environ.get("IG_USER_ID", "").strip() or DEFAULT_IG_USER_ID
     fb = f"https://graph.facebook.com/{VER}"
-    if uid:
-        me = call("GET", f"{fb}/{uid}", {"fields": "id,username"})
-        print(f"IG user: @{me.get('username')} {me.get('id')}")
-        return fb, uid
     errs = []
+    if uid:
+        try:
+            me = call("GET", f"{fb}/{uid}", {"fields": "id,username"})
+            print(f"IG user: @{me.get('username')} {me.get('id')}")
+            return fb, uid
+        except RuntimeError as e:
+            errs.append(f"graph.facebook.com/{uid}: {e}")
+        # Instagram-login token (IGAA...) does not work on graph.facebook.com
+        ig = f"https://graph.instagram.com/{VER}"
+        try:
+            me = call("GET", f"{ig}/me", {"fields": "user_id,username"})
+            if me.get("user_id"):
+                print(f"IG user via Instagram Login: @{me.get('username')} {me['user_id']}")
+                return ig, str(me["user_id"])
+        except RuntimeError as e:
+            errs.append(f"graph.instagram.com/me: {e}")
+        raise RuntimeError("could not reach the Instagram user; " + " | ".join(errs))
     try:
         pages = call("GET", f"{fb}/me/accounts", {"fields": "name,instagram_business_account"})
         for p in pages.get("data", []):
