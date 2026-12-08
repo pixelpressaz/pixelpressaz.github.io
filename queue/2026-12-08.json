@@ -25,7 +25,9 @@
    "https://pixelpressaz.github.io/ig/2026-12-08/04-storyv2.jpg"
   ],
   "publish_at": "2026-12-08T10:15:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "17887560486529790",
+  "published_at": "2026-12-08T16:27:53+04:00"
  },
  {
   "id": "2026-12-08-02",
@@ -40,7 +42,9 @@
    "https://pixelpressaz.github.io/ig/2026-12-08/02-5v2.jpg"
   ],
   "publish_at": "2026-12-08T11:30:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "18118702823579646",
+  "published_at": "2026-12-08T16:28:28+04:00"
  },
  {
   "id": "2026-12-08-05",
@@ -51,7 +55,9 @@
    "https://pixelpressaz.github.io/ig/2026-12-08/05-storyv2.jpg"
   ],
   "publish_at": "2026-12-08T12:15:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "18057384401598443",
+  "published_at": "2026-12-08T16:28:42+04:00"
  },
  {
   "id": "2026-12-08-01r",
@@ -75,7 +81,9 @@
   "video": "https://pixelpressaz.github.io/ig/2026-12-08/02-reelv2.mp4",
   "cover": "https://pixelpressaz.github.io/ig/2026-12-08/02-reelv2.jpg",
   "publish_at": "2026-12-08T14:30:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "18095012180701643",
+  "published_at": "2026-12-08T16:27:38+04:00"
  },
  {
   "id": "2026-12-08-06",
