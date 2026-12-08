@@ -85,5 +85,64 @@
   ],
   "publish_at": "2026-12-08T15:45:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-08-14",
+  "type": "story",
+  "exp": "D1-T4",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-08/14-story.jpg"
+  ],
+  "publish_at": "2026-12-08T16:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-08-11",
+  "type": "carousel",
+  "exp": "D1-T2,D1-T3,D1-T4",
+  "caption": "🚇 Bakı metrosunda Qırmızı və Yaşıl xətlərin ayrılması üçün \"Cəfər Cabbarlı\"–\"Nizami\" arasında qazılan tunellərin 70%-i hazırdır, ümumi tikinti işlərinin isə 48%-i icra olunub.\n\nLayihə bitəndə hər xətt müstəqil idarə olunacaq: qatarların intervalı və sayı sərnişin axınına görə ayrıca tənzimlənəcək, Yaşıl xətt \"Dərnəgül–Xətai\" istiqamətində işləyəcək.\n\nMetroda xətlərin ayrılmasını gözləyirsiniz? Bəli/Xeyr yazın 👇\n\nMənbə: APA, Trend, AZƏRTAC\nFoto: Trend, APA\n\n#azərbaycan #bakımetrosu #metro #bakı",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-08/11-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-08/11-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-08/11-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-08/11-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-08/11-5.jpg"
+  ],
+  "publish_at": "2026-12-08T17:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-08-15",
+  "type": "story",
+  "exp": "D1-T4",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-08/15-story.jpg"
+  ],
+  "publish_at": "2026-12-08T18:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-08-11r",
+  "type": "reel",
+  "exp": "D1-T2,D1-T3,D1-T4",
+  "caption": "Video | 🚇 Bakı metrosunda Qırmızı və Yaşıl xətlərin ayrılması üçün \"Cəfər Cabbarlı\"–\"Nizami\" arasında qazılan tunellərin 70%-i hazırdır, ümumi tikinti işlərinin isə 48%-i icra olunub.\n\n• Tunel qazıntısı: 70% hazırdır\n• Ümumi tikinti: 48% icra olunub\n• Yeni tunellər: 211,5 metr\n\nMetroda xətlərin ayrılmasını gözləyirsiniz? Bəli/Xeyr yazın 👇 Yadda saxla və paylaş.\n\nMənbə: APA, Trend, AZƏRTAC\nFoto: Trend, APA\n\n#azərbaycan #bakımetrosu #metro #bakı",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-08/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-08/11-reel.jpg",
+  "publish_at": "2026-12-08T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-08-16",
+  "type": "story",
+  "exp": "D1-T4",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-08/16-story.jpg"
+  ],
+  "publish_at": "2026-12-08T22:15:00+04:00",
+  "status": "pending"
  }
 ]
