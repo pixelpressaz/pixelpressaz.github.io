@@ -55,7 +55,9 @@
   "video": "https://pixelpressaz.github.io/ig/2026-12-07/01-reel.mp4",
   "cover": "https://pixelpressaz.github.io/ig/2026-12-07/01-reel.jpg",
   "publish_at": "2026-12-07T13:00:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "17970327357238963",
+  "published_at": "2026-12-08T06:21:11+04:00"
  },
  {
   "id": "2026-12-07-03",
@@ -137,7 +139,9 @@
   "video": "https://pixelpressaz.github.io/ig/2026-12-07/11-reel.mp4",
   "cover": "https://pixelpressaz.github.io/ig/2026-12-07/11-reel.jpg",
   "publish_at": "2026-12-07T20:30:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "18093761093703276",
+  "published_at": "2026-12-08T06:22:02+04:00"
  },
  {
   "id": "2026-12-07-13",
