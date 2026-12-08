@@ -15,3 +15,9 @@ for path, prm in [("me", {"fields": "id,name"}), ("me/permissions", {})]:
             print("ME", json.dumps(r, ensure_ascii=False))
     except RuntimeError as e:
         print(f"{path}: XƏTA {e}")
+
+ig = f"https://graph.instagram.com/{VER}"
+try:
+    print("IG_ME", json.dumps(call("GET", f"{ig}/me", {"fields": "user_id,username"}), ensure_ascii=False))
+except RuntimeError as e:
+    print(f"ig me: XƏTA {e}")
