@@ -67,6 +67,12 @@ def find_user():
     uid = os.environ.get("IG_USER_ID", "").strip() or DEFAULT_IG_USER_ID
     fb = f"https://graph.facebook.com/{VER}"
     errs = []
+    if TOKEN.startswith("IGAA"):
+        # Instagram-login token: only graph.instagram.com accepts it
+        ig = f"https://graph.instagram.com/{VER}"
+        me = call("GET", f"{ig}/me", {"fields": "user_id,username"})
+        print(f"IG user via Instagram Login: @{me.get('username')} {me.get('user_id')}")
+        return ig, str(me["user_id"])
     if uid:
         try:
             me = call("GET", f"{fb}/{uid}", {"fields": "id,username"})
