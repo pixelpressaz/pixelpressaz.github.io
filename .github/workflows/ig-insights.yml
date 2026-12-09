@@ -3,6 +3,10 @@ name: ig-insights
 # Read-only: prints an aggregated Instagram insights report to the job log. Manual run only.
 on:
   workflow_dispatch:
+    inputs:
+      handles:
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -18,7 +22,15 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           GRAPH_VERSION: ${{ vars.GRAPH_VERSION }}
         run: python3 scripts/ig_diag.py
+      - name: Competitors
+        if: ${{ inputs.handles != '' }}
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GRAPH_VERSION: ${{ vars.GRAPH_VERSION }}
+          HANDLES: ${{ inputs.handles }}
+        run: python3 scripts/ig_competitors.py
       - name: Insights report
+        if: ${{ inputs.handles == '' }}
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ vars.IG_USER_ID }}
