@@ -223,6 +223,17 @@ def cleanup(now):
         print(f"cleanup: removed {removed} old published images")
 
 
+def open_now(pub, now):
+    """Dəli olsun T14 (2026-12-10): publish only 08:00-23:00 Baku. A post that fell due
+    outside that window waits until 08:30; nothing is skipped or dropped."""
+    t = now.astimezone(BAKU)
+    if not (8 <= t.hour < 23):
+        return False
+    p = pub.astimezone(BAKU)
+    night = not (8 <= p.hour < 23) or p.date() < t.date()
+    return not night or (t.hour, t.minute) >= (8, 30)
+
+
 def main():
     now = datetime.now(BAKU)
     due = []  # (publish_at, file, index)
@@ -234,7 +245,7 @@ def main():
             if ONLY:
                 if it.get("id") == ONLY:
                     due.append((parse_t(it["publish_at"]), qf, i))
-            elif it.get("status") == "pending" and parse_t(it["publish_at"]) <= now:
+            elif it.get("status") == "pending" and parse_t(it["publish_at"]) <= now and open_now(parse_t(it["publish_at"]), now):
                 due.append((parse_t(it["publish_at"]), qf, i))
     # Reels first among due posts, then oldest first (Dəli olsun D1-T6, 2026-12-08); nothing is dropped
     due.sort(key=lambda d: (queues[d[1]][d[2]].get("type") != "reel", d[0]))
