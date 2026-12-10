@@ -77,7 +77,9 @@
    "https://pixelpressaz.github.io/ig/2026-12-10/06-story.jpg"
   ],
   "publish_at": "2026-12-10T15:45:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "18204825985383615",
+  "published_at": "2026-12-10T16:40:51+04:00"
  },
  {
   "id": "2026-12-10-14",
@@ -88,7 +90,9 @@
    "https://pixelpressaz.github.io/ig/2026-12-10/14-story.jpg"
   ],
   "publish_at": "2026-12-10T16:30:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "18104411360428135",
+  "published_at": "2026-12-10T16:41:05+04:00"
  },
  {
   "id": "2026-12-10-11r",
