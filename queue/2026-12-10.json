@@ -76,5 +76,79 @@
   ],
   "publish_at": "2026-12-10T15:45:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-10-14",
+  "type": "story",
+  "exp": "D1-T4,D3-T14",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-10/14-story.jpg"
+  ],
+  "publish_at": "2026-12-10T16:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-10-11r",
+  "type": "reel",
+  "exp": "D1-T2,D3-T13,D2-T10,D3-T15,D3-T16,D3-T17,D3-T18,D3-T19,D1-T3,D1-T4,D3-T14",
+  "caption": "Bakıda dekabr pensiyası sabah ödənilir\n\nBakı, Sumqayıt və Abşeronda dekabr pensiyaları sabah, 11 dekabrda kartlara köçürüləcək. Qrafiki Dövlət Sosial Müdafiə Fondu açıqlayıb.\n\nRayonlarda qeydiyyatda olanlar üçün son tarix 18 dekabr, sosial müavinətlər üçün isə 23 dekabrdır. Güzəştli pensiyalar da adi qrafiklə ödənilir.\n\nValideynləriniz pensiyanı özü çəkir, yoxsa siz kömək edirsiniz? 👇 Yadda saxla və paylaş.\n\n#azərbaycan #pensiya #bakı #sosialmüdafiə\n\nMənbə: Oxu.az, APA, Trend\nVideo: Mixkit\nFoto: APA\nFotolar: Limkeeo (CC BY-SA 3.0); 彭嘉傑, Xoncha (CC BY-SA 4.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-10/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-10/11-reel.jpg",
+  "publish_at": "2026-12-10T17:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-10-15",
+  "type": "story",
+  "exp": "D1-T4,D3-T14",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-10/15-story.jpg"
+  ],
+  "publish_at": "2026-12-10T18:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-10-12",
+  "type": "carousel",
+  "exp": "D3-T20,D3-T21,D3-T19,D1-T3,D3-T14",
+  "caption": "Birbank tətbiqindən Çində və digər ölkələrdəki UnionPay kartlarına birbaşa pul köçürmək mümkün olub 💸\n\nXidmət C2C (kartdan-karta) bölməsindədir: kart nömrəsi və məbləğ yazılır, təsdiqdən əvvəl komissiya, məzənnə və limit görünür. Köçürmə alınmasa, pul avtomatik geri qayıdır.\n\nÇinə və ya xaricə pul göndərirsiniz? Bəli/Xeyr yazın 👇\n\n#azərbaycan #birbank #unionpay #pulköçürməsi\n\nMənbə: Technote.az, Oxu.az, Trend, Marja.az\nFotolar: 彭嘉傑 (CC BY-SA 4.0); Wechselberger (CC BY-SA 3.0); Ka Kit Pang (CC BY 3.0); www.Pixel.la Free Stock Photos (CC0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-10/12-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-10/12-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-10/12-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-10/12-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-10/12-5.jpg"
+  ],
+  "publish_at": "2026-12-10T19:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-10-13",
+  "type": "carousel",
+  "exp": "D3-T21,D3-T22,D3-T19,D1-T3,D3-T14",
+  "caption": "📱 Apple ABŞ-də 2026-cı ilin ən çox yüklənən iPhone tətbiqlərini açıqlayıb: ChatGPT yenə 1-ci, Google Gemini isə 10-cu yerdən 2-ci yerə qalxıb.\n\nSüni intellekt köməkçiləri artıq TikTok, WhatsApp və Instagram-ı geridə qoyur. Threads 6-cı yerə düşüb, CapCut isə ilk dəfə top-10-a girib. Oyunlarda Block Blast! və Roblox öndədir.\n\nBakıda hər gün süni intellekt köməkçisi istifadə edirsən: ChatGPT, yoxsa Gemini? 👇\n\n#dünya #chatgpt #gemini #appstore\n\nMənbə: Technote.az, 9to5Mac (Apple)\nFotolar: Pang Ka Kit (CC BY-SA 3.0); 彭嘉傑 (CC BY-SA 4.0); Ka Kit Pang (CC BY 3.0); www.Pixel.la Free Stock Photos (CC0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-10/13-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-10/13-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-10/13-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-10/13-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-10/13-5.jpg"
+  ],
+  "publish_at": "2026-12-10T21:45:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-10-16",
+  "type": "story",
+  "exp": "D1-T4,D3-T14",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-10/16-story.jpg"
+  ],
+  "publish_at": "2026-12-10T22:15:00+04:00",
+  "status": "pending"
  }
 ]
