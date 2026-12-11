@@ -52,5 +52,44 @@
   ],
   "publish_at": "2026-12-11T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-11-11",
+  "type": "carousel",
+  "exp": "D4-T23,D3-T12,D3-T21,D3-T17,D1-T3,D3-T14",
+  "caption": "Həftənin 5 rəqəmi: orta maaş 1 173 manat, metro tunelinin 70%-i qazılıb, 11 ayda 1,98 mlrd sərnişin 📊\n\nBu həftə əmlak arayışı mygov-a keçdi və 10 manata dəqiqələr içində alınır. Azərkosmos isə 10 ayda xaricə 21,7 mln dollarlıq peyk xidməti satıb. Hər cümə həftənin ən maraqlı rəqəmlərini bir yerdə toplayırıq.\n\nBu 5 rəqəmdən hansı səni daha çox təəccübləndirdi? 1-dən 5-ə qədər yaz 👇\n\n#azərbaycan #bakı #həftənin5rəqəmi #bakımetrosu\n\nMənbə: Oxu.az, Aqreqator.az, Trend, Report, APA, Ain.az (DSK)\nFoto: Trend, Turkic.World, Operativ Media, APA, AFN.az",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-11/11-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-11/11-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-11/11-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-11/11-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-11/11-5.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-11/11-6.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-11/11-7.jpg"
+  ],
+  "publish_at": "2026-12-11T19:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-11-12r",
+  "type": "reel",
+  "exp": "D4-T23,D3-T13,D2-T10,D3-T15,D3-T16,D3-T17,D3-T19,D1-T3,D3-T14",
+  "caption": "mygov artıq sənədinin vaxtını yadına salacaq\n\nmygov platforması şəxsiyyət vəsiqəsi, pasport və sürücülük vəsiqəsinin vaxtı bitməzdən əvvəl istifadəçiyə xatırlatma göndərir. Artıq sənədin bitdiyini son anda, növbədə öyrənmək lazım gəlməyəcək.\n\nƏdliyyə Nazirliyinin 18 xidməti üçün ödənişi Apple Pay və Google Pay ilə etmək olar, daha 4 xidmətə bu imkan 2027-nin birinci rübündə gələcək. Platformaya təhsil məlumatları və bağlama bəyannaməsi də əlavə edilib.\n\nSən sənədinin vaxtının bitdiyini adətən vaxtında xatırlayırsan, yoxsa son anda? 👇 Yadda saxla və paylaş.\n\n#azərbaycan #mygov #applepay #rəqəmsalxidmət\n\nMənbə: Aqreqator.az, Oxu.az (Qafqazinfo)\nVideo: Mixkit\nFotolar: 彭嘉傑 (CC BY-SA 4.0); VulcanSphere (CC BY 4.0); www.Pixel.la Free Stock Photos (CC0); Pang Ka Kit (CC BY-SA 3.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-11/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-11/12-reel.jpg",
+  "publish_at": "2026-12-11T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-11-14",
+  "type": "story",
+  "exp": "D4-T23,D3-T19,D3-T14",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-11/14-story.jpg"
+  ],
+  "publish_at": "2026-12-11T21:45:00+04:00",
+  "status": "pending"
  }
 ]
