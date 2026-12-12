@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-<url><loc>https://pixelpressaz.github.io/</loc><lastmod>2026-12-11</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
-<url><loc>https://pixelpressaz.github.io/xeber/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://pixelpressaz.github.io/</loc><lastmod>2026-12-12</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+<url><loc>https://pixelpressaz.github.io/xeber/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
 <url><loc>https://pixelpressaz.github.io/movzu/texnologiya/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
 <url><loc>https://pixelpressaz.github.io/movzu/iqtisadiyyat/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-<url><loc>https://pixelpressaz.github.io/movzu/sosial/</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://pixelpressaz.github.io/movzu/sosial/</loc><lastmod>2026-12-12</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
 <url><loc>https://pixelpressaz.github.io/movzu/idman/</loc><lastmod>2026-11-26</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
 <url><loc>https://pixelpressaz.github.io/movzu/elm/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
 <url><loc>https://pixelpressaz.github.io/movzu//</loc><lastmod>2026-12-11</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://pixelpressaz.github.io/gun/2026-12-12/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://pixelpressaz.github.io/gun/2026-12-11/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://pixelpressaz.github.io/gun/2026-12-10/</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://pixelpressaz.github.io/gun/2026-12-09/</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
@@ -57,6 +58,8 @@
 <url><loc>https://pixelpressaz.github.io/gun/2026-10-26/</loc><lastmod>2026-10-26</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://pixelpressaz.github.io/gun/2026-10-25/</loc><lastmod>2026-10-25</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
 <url><loc>https://pixelpressaz.github.io/gun/2026-10-24/</loc><lastmod>2026-10-24</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://pixelpressaz.github.io/xeber/2026-12-12-02/</loc><lastmod>2026-12-12T13:00:00+04:00</lastmod><image:image><image:loc>https://pixelpressaz.github.io/2026-12-12-02.jpg</image:loc></image:image></url>
+<url><loc>https://pixelpressaz.github.io/xeber/2026-12-12-01/</loc><lastmod>2026-12-12T10:00:00+04:00</lastmod><image:image><image:loc>https://pixelpressaz.github.io/2026-12-12-01.jpg</image:loc></image:image></url>
 <url><loc>https://pixelpressaz.github.io/xeber/2026-12-11-12/</loc><lastmod>2026-12-11T20:30:00+04:00</lastmod><image:image><image:loc>https://pixelpressaz.github.io/2026-12-11-12.jpg</image:loc></image:image></url>
 <url><loc>https://pixelpressaz.github.io/xeber/2026-12-11-11/</loc><lastmod>2026-12-11T19:00:00+04:00</lastmod><image:image><image:loc>https://pixelpressaz.github.io/2026-12-11-11.jpg</image:loc></image:image></url>
 <url><loc>https://pixelpressaz.github.io/xeber/2026-12-11-02/</loc><lastmod>2026-12-11T13:00:00+04:00</lastmod><image:image><image:loc>https://pixelpressaz.github.io/2026-12-11-02.jpg</image:loc></image:image></url>
