@@ -1,0 +1,50 @@
+[
+ {
+  "id": "2026-12-12-01",
+  "type": "carousel",
+  "exp": "D4-T23,D3-T20,D3-T21,D5-T25,D1-T3,D3-T14",
+  "caption": "ADY 9 yanvar 2027-dən Bakı-Qəbələ-Bakı qatar biletlərini 10% ucuz satacaq 🚆\n\nBileti ADY-nin saytından, ADY Mobile tətbiqindən və ya vağzal kassalarından almaq olar. Şirkət bu addımla qış mövsümündə Qəbələyə səfəri daha sərfəli etmək və ölkədaxili turizmi canlandırmaq istəyir.\n\nQəbələyə qatarla, yoxsa maşınla getməyi seçərdiniz? Qatar/Maşın yazın 👇\n\n#azərbaycan #qəbələ #ady #qatar\n\nMənbə: Aqreqator.az, Ain.az (AZƏRTAC, Modern.az)\nFoto: Aqreqator.az\nFotolar: W.carter (CC0); 彭嘉傑, Havin HP (CC BY-SA 4.0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-12/01-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-12/01-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-12/01-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-12/01-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-12/01-5.jpg"
+  ],
+  "publish_at": "2026-12-12T10:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-12-04",
+  "type": "story",
+  "exp": "D4-T23,D3-T14",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-12/04-story.jpg"
+  ],
+  "publish_at": "2026-12-12T11:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-12-02r",
+  "type": "reel",
+  "exp": "D4-T23,D3-T13,D2-T10,D3-T15,D3-T16,D3-T17,D1-T3,D3-T14",
+  "caption": "Ağzınacan dolu avtobusa görə sürücü cərimələnə bilər\n\nAvtobusda sərnişin sayı limitsiz deyil: şəhərdaxili marşrutda avtobus yalnız istehsalçının müəyyən etdiyi tam tutum qədər adam götürə bilər. Bu rəqəm salondakı lövhədə yazılır, məsələn, 33 oturacaqlı avtobus üçün 44 və ya 49 nəfər.\n\nLimit aşılarsa, İnzibati Xətalar Məcəlləsinin 322.0.7-ci maddəsi ilə 50 manat cərimə nəzərdə tutulur. Növbəti dəfə avtobusa minəndə lövhəyə baxın.\n\nSizin marşrutda avtobuslar nə qədər dolu olur: rahat, sıx, yoxsa ayaq basmağa yer yoxdur? 👇 Yadda saxla və paylaş.\n\n#azərbaycan #bakı #avtobus #ictimainəqliyyat\n\nMənbə: Ain.az, Avtosfer.az (Demokrat.az)\nVideo: Mixkit\nFotolar: shankar s. (CC BY 2.0); JIP, ThomasYehYeh, Panek (CC BY-SA 4.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-12/02-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-12/02-reel.jpg",
+  "publish_at": "2026-12-12T13:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-12-05",
+  "type": "story",
+  "exp": "D4-T23,D3-T14",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-12/05-story.jpg"
+  ],
+  "publish_at": "2026-12-12T15:30:00+04:00",
+  "status": "pending"
+ }
+]
