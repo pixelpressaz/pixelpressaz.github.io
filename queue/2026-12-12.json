@@ -52,5 +52,42 @@
   ],
   "publish_at": "2026-12-12T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-12-11",
+  "type": "carousel",
+  "exp": "D4-T23,D3-T19,D3-T21,D5-T25,D1-T3,D3-T14",
+  "caption": "Azərbaycanda 11 ayda internet xidmətlərinin dəyəri 657,4 mln manata çatıb, real artım 20,3%-dir 📶\n\nStatistika Komitəsinin yanvar-noyabr göstəricilərinə görə, mobil rabitə 1,22 mlrd manatla ən böyük pay olsa da, cəmi 2,5% artıb. İnternet isə ondan təxminən 8 dəfə sürətlə böyüyür. Ən böyük sıçrayış proqram təminatı xidmətlərindədir: 29,2%.\n\nSon bir ildə internetə xərcin artıb? Bəli/Xeyr yazın 👇\n\n#azərbaycan #internet #mobilrabitə #statistika\n\nMənbə: Aqreqator.az (Bakupost), Trend, APA (Dövlət Statistika Komitəsi)\nFoto: Aqreqator.az\nFotolar: Project Kei (CC BY-SA 4.0); Nachoman-au, Adamantios (CC BY-SA 3.0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-12/11-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-12/11-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-12/11-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-12/11-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-12/11-5.jpg"
+  ],
+  "publish_at": "2026-12-12T18:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-12-12r",
+  "type": "reel",
+  "exp": "D5-T24,D4-T23,D3-T13,D3-T15,D3-T16,D3-T22,D5-T25,D1-T3,D3-T14",
+  "caption": "Robot qatlanan iPhone-u həftələrlə dayanmadan bükdü\n\nCNET Apple-ın ilk qatlanan telefonu iPhone Duo-nu xüsusi maşına bağlayıb və canlı yayımda onu dayanmadan açıb-bağlayıb. Maşın gündə təxminən 20 min bükülmə edir. Sayğac 1 milyonu keçib, daxili ekran isə hələ də işləyir.\n\nTam qüsursuz da deyil: təxminən 400 min bükülmədən sonra şarnir boşalıb və telefon tam bərabər qapanmır. Test toz və qum kimi real şəraiti yoxlamır. iPhone Duo ABŞ-da 1 999 dollardan satılır.\n\nBakıda 1 999 dollara qatlanan iPhone alardınız? Bəli/Xeyr yazın 👇 Yadda saxla və paylaş.\n\n#dünya #iphoneduo #apple #smartfon\n\nMənbə: GSMArena, MacRumors (CNET), The Next Web\nVideo: Mixkit\nFoto: CNET, Apple, 9to5Mac\nFotolar: Ka Kit Pang (CC BY 3.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-12/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-12/12-reel.jpg",
+  "publish_at": "2026-12-12T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-12-14",
+  "type": "story",
+  "exp": "D4-T23,D3-T14",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-12/14-story.jpg"
+  ],
+  "publish_at": "2026-12-12T21:45:00+04:00",
+  "status": "pending"
  }
 ]
