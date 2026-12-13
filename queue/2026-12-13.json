@@ -1,0 +1,51 @@
+[
+ {
+  "id": "2026-12-13-01",
+  "type": "carousel",
+  "alt": "Avtomobil açarlarının yanında Azərbaycan sürücülük vəsiqəsi: sürücülük vəsiqəsi, imtahan, tibbi arayış və DYP cəriməsi qaydaları.",
+  "exp": "D4-T23,D3-T20,D3-T21,D5-T25,D6-T26,D1-T3,D3-T14",
+  "caption": "Sürücülük vəsiqəsi, imtahan və DYP cəriməsi: vəsiqə kimlərə verilmir 🚗\n\nQaydalar \"Yol hərəkəti haqqında\" Qanunun 33-35-ci maddələri və Nazirlər Kabinetinin 41 nömrəli qərarı ilə müəyyən olunub. Yaş həddinə çatmayan, tibbi cəhətdən yararsız sayılan, imtahandan keçməyən və ödənilməmiş yol cəriməsi olanlara vəsiqə verilmir. Hüququ məhkəmə və ya DYP qərarı ilə 1 ildən çox məhdudlaşdırılan şəxs vəsiqəni təcrübi imtahanı yenidən verdikdən sonra geri ala bilər.\n\nSən vəsiqəni ilk cəhddən almısan? Bəli/Xeyr yaz 👇\n\n#azerbaycan #sürücülükvəsiqəsi #dyp #bakı\n\nMənbə: Aqreqator.az, Ain.az (Modern.az, Azxeber.com)\nFoto: Aqreqator.az\nFotolar: Roger A Smith (CC BY-SA 2.0); Mariordo Mario Roberto Duran Ortiz/Leticia Ferreir (CC BY-SA 3.0); Wertuose (CC BY-SA 4.0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-13/01-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-13/01-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-13/01-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-13/01-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-13/01-5.jpg"
+  ],
+  "publish_at": "2026-12-13T10:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-13-04",
+  "type": "story",
+  "exp": "D4-T23,D3-T14",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-13/04-story.jpg"
+  ],
+  "publish_at": "2026-12-13T11:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-13-02r",
+  "type": "reel",
+  "exp": "D4-T23,D3-T13,D3-T15,D3-T16,D3-T17,D5-T25,D6-T26,D1-T3,D3-T14",
+  "caption": "Lökbatanla metro arasında bu gündən yeni avtobuslar\n\nBakı avtobus xəbəri: Lökbatan qəsəbəsini Elmlər Akademiyası metrosu ilə birləşdirən 206 nömrəli marşrutda 13 dekabrdan yeni avtobuslar işləyir. Xəttə sıxılmış təbii qazla (CNG) işləyən 9 ekoloji təmiz avtobus çıxır, interval təxminən 15 dəqiqədir.\n\nÖdəniş yalnız nağdsızdır, gediş haqqı 0,70 manat müəyyən edilib. Nağd pulla minmək mümkün olmayacaq, ona görə kartın balansını əvvəlcədən yoxlamaq lazımdır.\n\n70 qəpik şəhər avtobusu üçün normal qiymətdir? Bəli/Xeyr yazın 👇 Yadda saxla və paylaş.\n\n#bakı #lökbatan #avtobus #bakıavtobus\n\nMənbə: Oxu.az, Aqreqator.az, Trend (AYNA)\nVideo: Mixkit\nFoto: AYNA\nFotolar: ThomasYehYeh, Panek (CC BY-SA 4.0); Adam Jones (CC BY-SA 2.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-13/02-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-13/02-reel.jpg",
+  "publish_at": "2026-12-13T13:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-13-05",
+  "type": "story",
+  "exp": "D4-T23,D3-T14",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-13/05-story.jpg"
+  ],
+  "publish_at": "2026-12-13T15:30:00+04:00",
+  "status": "pending"
+ }
+]
