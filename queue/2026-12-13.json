@@ -53,5 +53,43 @@
   ],
   "publish_at": "2026-12-13T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-13-11",
+  "type": "carousel",
+  "alt": "Kosmosda qızılı antenalı NASA Voyager 1 zondu: Voyager 1, NASA, kosmos, kompüteri söndürüb-yandırmaqla 24 gündən sonra yenidən əlaqə.",
+  "exp": "D4-T23,D3-T21,D3-T22,D5-T25,D6-T26,D1-T3,D3-T14",
+  "caption": "NASA Voyager 1 zondu 24 gün susdu, kompüterini söndürüb-yandırıb düzəltdilər 🛰️\n\n1977-ci ildən uçan zond 14 noyabrda məlumat göndərməyi dayandırmışdı. Mühəndislər 25,9 mlrd km məsafədən bort kompüterini yenidən başlatdılar və 8 dekabrda texniki məlumat yenidən gəlməyə başladı. Elmi məlumat hələ gəlmir, səbəb araşdırılır.\n\nBakıda belə 49 il xarab olmayan texnika satılsa, alardın? Bəli/Xeyr yaz 👇\n\n#dünya #nasa #voyager1 #azerbaycan\n\nMənbə: NASA, Ars Technica\nFoto: NASA\nFotolar: NASA/JPL (Public domain); Ryan Wick, Justin Cowart (CC BY 2.0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-13/11-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-13/11-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-13/11-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-13/11-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-13/11-5.jpg"
+  ],
+  "publish_at": "2026-12-13T18:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-13-12r",
+  "type": "reel",
+  "exp": "D5-T24,D4-T23,D3-T13,D3-T15,D3-T16,D3-T22,D5-T25,D6-T26,D1-T3,D3-T14",
+  "caption": "Ledi Qaqa oyun dünyasını şoka saldı\n\nThe Witcher 4 və Ledi Qaqa: CD Projekt Red The Game Awards 2026-da oyunun yeni treylerini göstərdi və müğənninin oyunda Aureliya Vanderhof rolunu oynadığını açıqladı. Aureliya Sintranın qubernatorudur, treylerdə isə qaranlıq tərəfi, vampir zadəgan obrazı görünür.\n\nLedi Qaqa personaja həm səsini verib, həm də hərəkətlərini motion capture ilə yazdırıb. Baş qəhrəman Ciridir, Geralt da qısa görünür. Oyun 2028-ci ildə PS5, Xbox Series X|S və PC üçün çıxacaq, yəni The Witcher 3-dən 13 il sonra.\n\nBakıda The Witcher 4-ü 2028-ə qədər gözləyən varmı? Bəli/Xeyr yazın 👇 Yadda saxla və paylaş.\n\n#azerbaycan #thewitcher4 #ladygaga #oyun\n\nMənbə: Eurogamer, GameSpot, Windows Central\nFoto: CD Projekt Red\nFotolar: Jean-Marc Trappler, Sonson2 (CC BY-SA 4.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-13/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-13/12-reel.jpg",
+  "publish_at": "2026-12-13T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-13-14",
+  "type": "story",
+  "exp": "D4-T23,D3-T14",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-13/14-story.jpg"
+  ],
+  "publish_at": "2026-12-13T21:45:00+04:00",
+  "status": "pending"
  }
 ]
