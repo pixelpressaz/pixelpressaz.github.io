@@ -162,8 +162,18 @@ def publish(base, uid, item):
             return None
         return call("POST", f"{base}/{uid}/media_publish", {"creation_id": c["id"]})["id"]
     children = []
+    alt = item.get("alt")  # T26: alt text helps Instagram search; dropped if the API refuses it
     for url in item["images"]:
-        c = call("POST", f"{base}/{uid}/media", {"image_url": url, "is_carousel_item": "true"})
+        p = {"image_url": url, "is_carousel_item": "true"}
+        if alt:
+            try:
+                c = call("POST", f"{base}/{uid}/media", dict(p, alt_text=alt))
+            except RuntimeError as e:
+                print(f"  alt_text refused, retrying without: {str(e)[:120]}")
+                alt = None
+                c = call("POST", f"{base}/{uid}/media", p)
+        else:
+            c = call("POST", f"{base}/{uid}/media", p)
         children.append(c["id"])
     for cid in children:
         wait_finished(base, cid)
