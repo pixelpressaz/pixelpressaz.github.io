@@ -15,8 +15,7 @@
    "https://pixelpressaz.github.io/ig/2026-12-14/01-7.jpg"
   ],
   "publish_at": "2026-12-14T09:00:00+04:00",
-  "status": "error",
-  "error": "HTTP 500: An unknown error has occurred. (type=OAuthException, code=1, sub=None)"
+  "status": "pending"
  },
  {
   "id": "2026-12-14-04",
@@ -32,11 +31,11 @@
  {
   "id": "2026-12-14-02r",
   "type": "reel",
-  "exp": "D4-T23,D3-T13,D3-T15,D3-T16,D3-T19,D5-T25,D6-T26,D7-T27,D1-T3,D3-T14",
+  "exp": "D4-T23,D3-T13,D3-T15,D3-T16,D3-T19,D5-T25,D6-T26,D7-T27,D1-T3,D3-T14,D8-T28",
   "caption": "Evlərdə stasionar telefonlar sürətlə bağlanır\n\nEv telefonu, Aztelekom, sabit xətt: Azərbaycanda mənzillərdə stasionar telefonların sayı 5 ildə 39,4% azalıb. 2021-ci ildə 1 377 164 xətt vardısa, 2025-ci ildə 834 146 qalıb. Təkcə ötən il 261 mindən çox xətt bağlanıb.\n\nBakıda mənzil telefonları 615 mindən 474 minə enib. Aztelekom xidmətin qaldığını, amma köhnə mis kabellərin fiber-optikaya keçirildiyini deyir: 3 milyondan çox ev və ofis artıq fiber şəbəkə ilə əhatə olunub.\n\nSizin evdə ev telefonu var? 1 – var, 2 – yoxdur 👇 Yadda saxla və paylaş.\n\n#azerbaycan #bakı #evtelefonu #aztelekom\n\nMənbə: Oxu.az, Baku.ws (Kaspi), Modern.az (DSK), Aztelekom\nVideo: Mixkit\nFoto: Kaspi\nFotolar: Rama (CC BY-SA 2.0 fr); NeONBRAND neonbrand (CC0); Stealth Communications (CC BY-SA 4.0) / Wikimedia Commons",
   "images": [],
-  "video": "https://pixelpressaz.github.io/ig/2026-12-14/02-reel.mp4",
-  "cover": "https://pixelpressaz.github.io/ig/2026-12-14/02-reel.jpg",
+  "video": "https://pixelpressaz.github.io/ig/2026-12-14/02-reel-v2.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-14/02-reel-v2.jpg",
   "publish_at": "2026-12-14T13:00:00+04:00",
   "status": "pending"
  },
