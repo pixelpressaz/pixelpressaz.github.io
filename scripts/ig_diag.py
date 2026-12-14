@@ -25,7 +25,7 @@ except RuntimeError as e:
 # Last 45 own posts (read-only): timestamp, type, likes, comments, caption start
 try:
     uid = os.environ.get("IG_USER_ID", "").strip() or "17841425341415868"
-    r = call("GET", f"{fb}/{uid}/media", {"fields": "timestamp,media_product_type,like_count,comments_count,caption", "limit": 45})
+    r = call("GET", f"{fb}/{uid}/media", {"fields": "timestamp,media_product_type,like_count,comments_count,caption", "limit": 100})
     for m in r.get("data", []):
         c = (m.get("caption") or "").replace("\n", " ")[:90]
         print(f"OWN {m['timestamp'][:16]} {m.get('media_product_type')} like={m.get('like_count')} com={m.get('comments_count')} | {c}")
