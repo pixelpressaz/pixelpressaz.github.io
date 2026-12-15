@@ -1,0 +1,53 @@
+[
+ {
+  "id": "2026-12-15-04",
+  "type": "story",
+  "exp": "D4-T23,D3-T14,T30",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-15/04-story.jpg"
+  ],
+  "publish_at": "2026-12-15T08:45:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-15-01",
+  "type": "carousel",
+  "alt": "Yeni doğulmuş körpənin balaca ayaqları: uşaq pulu, uşağın anadan olmasına görə 600 manat birdəfəlik müavinət, DSMF ödənişi 15 dekabr.",
+  "exp": "D4-T23,D3-T20,D3-T21,D5-T25,D6-T26,D7-T27,T28,T29,T30,D8-T32,D3-T14",
+  "caption": "Uşaq pulu, birdəfəlik müavinət, 600 manat: ayın ilk yarısı üzrə birdəfəlik müavinətlər bu gün, 15 dekabrda ödənilir 👶\n\nUşağın anadan olmasına görə müavinəti Dövlət Sosial Müdafiə Fondu ərizəsiz, proaktiv qaydada təyin edir: doğum qeydiyyatdan keçəndən sonra valideynə bildiriş gəlir. Bu ilin 11 ayında 79 304 körpəyə görə belə ödəniş edilib.\n\n📩 Bunu körpəsi təzə doğulan dostuna göndər.\n\nBu 600 manatı nəyə xərcləyərdin? 1 – uşaq arabası, 2 – bez və qida, 3 – yığım 👇\n\n#azerbaycan #müavinət #uşaqpulu #bakı\n\nMənbə: Oxu.az, APA, Trend (ƏƏSMN, DSMF)\nFotolar: sergio santos, Ajay Suresh (CC BY 2.0); 彭嘉傑, TheUnaverageJoe (CC BY-SA 4.0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-15/01-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-15/01-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-15/01-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-15/01-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-15/01-5.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-15/01-6.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-15/01-7.jpg"
+  ],
+  "publish_at": "2026-12-15T10:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-15-02r",
+  "type": "reel",
+  "exp": "D4-T23,D3-T13,D3-T15,D3-T16,D3-T17,D5-T25,D6-T26,D7-T27,T28,T29,T30,D8-T32,D3-T14",
+  "caption": "Maşın bazarında qiymətlər noyabrda geri çəkildi\n\nMaşın bazarı, avtomobil qiymətləri, Bakı: noyabrda ən çox satılan 9 kütləvi modeldən 8-i ucuzlaşıb. Qiymətləndiricilər Palatasına görə eyni modellər orta hesabla 1,1% ucuz təklif olunur, median qiymət isə 19 500 manatda qalıb.\n\nBakıda median qiymət 23 900, Bakıdan kənarda 12 800 manatdır. Hər əlavə istismar ili maşını orta hesabla 5,8% ucuzladır, vuruğu olan rənglənməmiş maşın isə 23,1% ucuz satılır.\n\n📩 Bunu maşın almaq istəyən dostuna göndər.\n\nSən maşına neçə manat ayırardın? Rəqəm yaz 👇 Yadda saxla və paylaş.\n\n#bakı #maşınbazarı #avtomobil #azerbaycan\n\nMənbə: Oxu.az, Aqreqator.az, Sfera.az, Milli.az (AQP)\nVideo: Mixkit\nFotolar: Kapeter77, Gabriel Picard (CC BY-SA 4.0); Mariordo Mario Roberto Duran Ortiz/Leticia Ferreir (CC BY-SA 3.0); Brian Snelson (CC BY 2.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-15/02-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-15/02-reel.jpg",
+  "publish_at": "2026-12-15T13:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-15-05",
+  "type": "story",
+  "exp": "D4-T23,D3-T14,T30",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-15/05-story.jpg"
+  ],
+  "publish_at": "2026-12-15T15:30:00+04:00",
+  "status": "pending"
+ }
+]
