@@ -55,5 +55,46 @@
   ],
   "publish_at": "2026-12-15T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-15-11",
+  "type": "carousel",
+  "alt": "Bakıda taksi avtomobili: taksi sürücüləri üçün DİM imtahanı 17 dekabrda, 20 test, 10 bal, şəhadətnamə 7 il.",
+  "exp": "D4-T23,D3-T20,D3-T21,D5-T25,D6-T26,D7-T27,T28,T29,T30,T32,D3-T14",
+  "caption": "Taksi sürücüləri, DİM imtahanı: 17 dekabrda 817 nəfər test verəcək 🚕\n\nİmtahan Bakıda DİM-in elektron imtahan korpusunda və Naxçıvanda keçiriləcək. 1 saatda 20 test cavablandırılır, 10 bal toplayan 7 il etibarlı şəhadətnamə alır. Gəncədəki imtahan isə 22 dekabra keçirilib.\n\n📩 Bunu taksi sürən dostuna göndər.\n\nTaksi sürücüsü olmaq üçün imtahan lazımdır? 1 – hə, 2 – yox 👇\n\n#azerbaycan #taksi #dim #bakı\n\nMənbə: DİM, Trend, Aqreqator.az\nFotolar: Interfase, Dobrislava (CC BY-SA 4.0); NAVFAC (CC BY 2.0); Radosław Botev (CC BY 3.0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-15/11-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-15/11-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-15/11-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-15/11-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-15/11-5.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-15/11-6.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-15/11-7.jpg"
+  ],
+  "publish_at": "2026-12-15T18:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-15-12r",
+  "type": "reel",
+  "exp": "D5-T24,D4-T23,D3-T13,D3-T15,D3-T16,D3-T22,D5-T25,D6-T26,D7-T27,T28,T29,T30,T32,D3-T14",
+  "caption": "Əfsanəvi Skyline yenə əl ilə ötürülür\n\nNissan Skyline qayıtdı: 14-cü nəsil sedan Yaponiyada təqdim olundu və alıcılara yenə mexaniki qutu seçimi verir. İçində 3,0 litrlik biturbo V6 var, güc arxa təkərlərə gedir.\n\nSatış 2027-ci ilin yazında Yaponiyada başlayacaq. Qiymət və mühərrikin gücü hələ açıqlanmayıb, modelin başqa ölkələrə gəlişi də bəlli deyil.\n\n📩 Bunu maşın həvəskarı dostuna göndər.\n\nBakıda mexaniki qutulu maşın sürərdin? 1 – hə, 2 – yox, yalnız avtomat 👇 Yadda saxla və paylaş.\n\n#nissan #skyline #avtomobil #bakı\n\nMənbə: Oxu.az, BMWBlog, Journal Arta\nVideo: Mixkit\nFotolar: TTTNIS (CC0); Kazyakuruma (CC BY-SA 4.0); Brian Snelson (CC BY 2.0); Andreas Bunen (CC BY-SA 3.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-15/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-15/12-reel.jpg",
+  "trial": true,
+  "publish_at": "2026-12-15T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-15-14",
+  "type": "story",
+  "exp": "D4-T23,D3-T14,T30",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-15/14-story.jpg"
+  ],
+  "publish_at": "2026-12-15T21:45:00+04:00",
+  "status": "pending"
  }
 ]
