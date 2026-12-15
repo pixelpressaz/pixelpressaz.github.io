@@ -155,7 +155,16 @@ def publish(base, uid, item):
         params = {"media_type": "REELS", "video_url": item["video"], "caption": item["caption"], "share_to_feed": "true"}
         if item.get("cover"):
             params["cover_url"] = item["cover"]
-        c = call("POST", f"{base}/{uid}/media", params)
+        c = None
+        if item.get("trial"):  # T31: trial Reel, shown to non-followers first; dropped if the API refuses it
+            try:
+                tp = {k: v for k, v in params.items() if k != "share_to_feed"}
+                c = call("POST", f"{base}/{uid}/media", dict(tp, trial_params=json.dumps({"graduation_strategy": "SS_PERFORMANCE"})))
+                print("  trial reel container created")
+            except RuntimeError as e:
+                print(f"  trial refused, retrying without: {str(e)[:120]}")
+        if c is None:
+            c = call("POST", f"{base}/{uid}/media", params)
         wait_finished(base, c["id"], limit=480)
         if DRY:
             print(f"  DRY_RUN: reel container {c['id']} FINISHED, not published")
