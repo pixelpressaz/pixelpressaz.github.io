@@ -55,5 +55,45 @@
   ],
   "publish_at": "2026-12-16T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-16-11",
+  "type": "carousel",
+  "alt": "Əldə smartfon və manat əskinasları: icra borcu vaxtında ödənsə, xüsusi icra məmurunun 173 manatlıq standart haqqı tutulmur, Mobil İcra tətbiqi.",
+  "exp": "D4-T23,D3-T20,D3-T21,D5-T25,D6-T26,D7-T27,T28,T29,T30,T32,D3-T14",
+  "caption": "İcra borcu və xüsusi icra məmuru: borcu vaxtında ödəyən 1 000 manatlıq borcda 173 manat haqq ödəmir 💸\n\nXüsusi icra məmuru işə başlayanda borcludan standart haqq tutulması barədə qərar verir. Borc könüllü icra müddəti bitənədək tam ödənsə, qanun bu haqqı ləğv edir. Borcunu və müddəti “Mobil İcra” tətbiqində yoxlamaq olar.\n\n📩 Bunu kredit borcu olan dostuna göndər.\n\n1 000 manat borca 173 manat haqq: çoxdur? 1 – hə, 2 – yox 👇\n\n#azerbaycan #icraborcu #borc #bakı\n\nMənbə: Trend, Ədliyyə Nazirliyi\nFotolar: 彭嘉傑, PattayaPatrol (CC BY-SA 4.0); www.Pixel.la Free Stock Photos (CC0); Radosław Botev (CC BY 3.0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-16/11-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-16/11-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-16/11-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-16/11-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-16/11-5.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-16/11-6.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-16/11-7.jpg"
+  ],
+  "publish_at": "2026-12-16T18:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-16-12r",
+  "type": "reel",
+  "exp": "D5-T24,D4-T23,D3-T13,D3-T15,D3-T16,D3-T22,D5-T25,D6-T26,D7-T27,T28,T29,T30,T32,D3-T14",
+  "caption": "Gemini Mac-də işləri sənin yerinə görür\n\nGoogle Gemini artıq Mac-də işləri sənin yerinə görə bilir və bu funksiya pulsuz oldu. Süni intellekt ayrıca virtual ekranda proqramları açır, formaları doldurur, faylları hazırlayır, sən isə hər həssas addımı özün təsdiqləyirsən.\n\nHələlik pulsuz versiya ABŞ, Hindistan, Yaponiya və Cənubi Koreyada, ingilis dilində açılıb. Azərbaycan və Avropa ölkələri siyahıda yoxdur.\n\n📩 Bunu MacBook işlədən dostuna göndər.\n\nBakıda kompüterini süni intellektə tapşırardın? 1 – hə, 2 – yox 👇 Yadda saxla və paylaş.\n\n#gemini #google #macbook #bakı\n\nMənbə: Google, MacRumors, The Next Web\nVideo: Mixkit\nFotolar: www.Pixel.la Free Stock Photos (CC0); The Pancake of Heaven!, Daniel L. Lu (user:dllu) (CC BY-SA 4.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-16/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-16/12-reel.jpg",
+  "publish_at": "2026-12-16T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-16-14",
+  "type": "story",
+  "exp": "D4-T23,D3-T14,T30",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-16/14-story.jpg"
+  ],
+  "publish_at": "2026-12-16T21:45:00+04:00",
+  "status": "pending"
  }
 ]
