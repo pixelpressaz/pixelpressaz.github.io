@@ -31,3 +31,20 @@ try:
         print(f"OWN {m['timestamp'][:16]} {m.get('media_product_type')} like={m.get('like_count')} com={m.get('comments_count')} | {c}")
 except RuntimeError as e:
     print(f"own media: XƏTA {e}")
+
+# Comments on own posts of the last 3 days (read-only): text, author, time, existing replies
+try:
+    import datetime as _dt
+    cut = (_dt.datetime.utcnow() - _dt.timedelta(days=3)).strftime("%Y-%m-%dT%H:%M")
+    r = call("GET", f"{fb}/{uid}/media", {"fields": "id,timestamp,comments_count,caption", "limit": 40})
+    for m in r.get("data", []):
+        if m["timestamp"][:16] < cut or not m.get("comments_count"):
+            continue
+        cap = (m.get("caption") or "").split("\n")[0][:70]
+        cs = call("GET", f"{fb}/{m['id']}/comments", {"fields": "id,text,timestamp,username,replies{text,username}"})
+        for c in cs.get("data", []):
+            print(f"COMMENT media={m['id']} cid={c['id']} {c.get('timestamp','')[:16]} @{c.get('username')} | {c.get('text','')} || post: {cap}")
+            for rp in (c.get("replies") or {}).get("data", []):
+                print(f"  REPLY @{rp.get('username')} | {rp.get('text','')}")
+except RuntimeError as e:
+    print(f"comments: XƏTA {e}")
