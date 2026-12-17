@@ -54,5 +54,45 @@
   ],
   "publish_at": "2026-12-17T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-17-11",
+  "type": "carousel",
+  "alt": "Qabda düyü dənələri: Azərbaycanda 2025-ci ildə 21 min ton düyü istehsal olunub, 55 min ton idxal edilib, plov düyüsü, Hindistan.",
+  "exp": "D4-T23,D3-T21,D5-T25,D6-T26,D7-T27,T28,T29,T30,T32,D3-T14",
+  "caption": "Düyü idxalı: Azərbaycan 2025-ci ildə 55 min ton düyü gətirib, yerli istehsal isə 21 min ton olub 🍚\n\nYerli istehsal beş ildə təxminən 2,3 dəfə artsa da, bazardakı düyünün 70 faizdən çoxu hələ xaricdən, əsasən Hindistandan gəlir. Bir ton idxal düyünün orta dəyəri 2024-cü ildə 1 028 dollara çatmışdı, 2025-ci ildə 912 dollara enib.\n\n📩 Bunu plov bişirən dostuna göndər.\n\nBir kilo düyüyə neçə manat verirsən? Rəqəm yaz 👇\n\n#azerbaycan #düyü #plov #bakı\n\nMənbə: Aqreqator.az (Konkret.az)\nFotolar: LP3567 886023 (CC BY-SA 4.0); Billy Hathorn, Kagor (CC BY-SA 3.0); Harrison Keely (CC BY 4.0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-17/11-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-17/11-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-17/11-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-17/11-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-17/11-5.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-17/11-6.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-17/11-7.jpg"
+  ],
+  "publish_at": "2026-12-17T18:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-17-12r",
+  "type": "reel",
+  "exp": "D5-T24,D4-T23,D3-T13,D3-T15,D3-T16,D3-T22,D5-T25,D6-T26,D7-T27,T28,T30,T32,D3-T14",
+  "caption": "Fotoqraflar istədi, Adobe AI düyməsi verdi\n\nAdobe Photoshop və Lightroom-da generativ süni intellekti bir parametrlə söndürmək mümkün oldu. Fotoqraflar və dizaynerlər uzun müddət belə düymə istəyirdi.\n\nParametr Photoshop 28.1, Lightroom Classic 16.1 və Lightroom 10.1-də mərhələli açılır. Söndürəndə Generative Fill kimi alətlər bağlanır, amma obyekt seçimi və maskalama qalır.\n\nAdobe-a görə Lightroom istifadəçilərinin yalnız üçdə biri generativ AI işlədir. Növbədə Illustrator və InDesign var.\n\n📩 Bunu Photoshop işlədən dostuna göndər.\n\nBakıda Photoshop-da AI-ni söndürərdin? 1 – hə, 2 – yox 👇 Yadda saxla və paylaş.\n\n#photoshop #adobe #lightroom #bakı\n\nMənbə: Engadget, Digital Camera World, PetaPixel\nVideo: Mixkit\nFotolar: www.Pixel.la Free Stock Photos, Alexander-design, SankalpSasnur (CC0); Mariochom (CC BY-SA 4.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-17/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-17/12-reel.jpg",
+  "publish_at": "2026-12-17T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-17-14",
+  "type": "story",
+  "exp": "D4-T23,D3-T14,T30",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-17/14-story.jpg"
+  ],
+  "publish_at": "2026-12-17T21:45:00+04:00",
+  "status": "pending"
  }
 ]
