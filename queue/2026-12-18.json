@@ -18,6 +18,24 @@
   "status": "pending"
  },
  {
+  "id": "2026-12-18-06",
+  "type": "carousel",
+  "alt": "TikTok təqdimatı Bakıda: TikTok-da Azərbaycan axtarışı ABŞ-da 3 qat, Qafqaz 73 qat artıb, #azerbaijan 4,8 milyon paylaşım, turizm.",
+  "exp": "user-urgent",
+  "caption": "TikTok-da Azərbaycan axtarışı ABŞ-da 3 qatdan çox artıb, \"Caucasus\" sorğusu isə 73 qat 🇦🇿\n\nPlatformada #azerbaijan 4,8 milyon, #baku 4,5 milyon paylaşımı birləşdirir. #travelazerbaijan ilə paylaşımlar bir ildə 80% çoxalıb, Qəbələ, Şəki və Naxçıvan da sürətlə böyüyür. Dekabrın əvvəlində TikTok və Azərbaycan Turizm Bürosu memorandum imzalayıb.\n\n📩 Bunu səyahəti sevən dostuna göndər.\n\nXaricdən dostun gəlsə, hara aparardın? 1 – Bakı, 2 – regionlar 👇\n\n#tiktok #turizm #azerbaycan #bakı\n\nMənbə: TikTok\nFoto: TikTok",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-18/06-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-18/06-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-18/06-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-18/06-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-18/06-5.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-18/06-6.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-18/06-7.jpg"
+  ],
+  "publish_at": "2026-12-18T10:39:20+04:00",
+  "status": "pending"
+ },
+ {
   "id": "2026-12-18-04",
   "type": "story",
   "exp": "D4-T23,D3-T14,T30",
@@ -48,6 +66,17 @@
    "https://pixelpressaz.github.io/ig/2026-12-18/05-story.jpg"
   ],
   "publish_at": "2026-12-18T15:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-18-06r",
+  "type": "reel",
+  "exp": "user-urgent",
+  "caption": "Amerikalılar Qafqazı 73 qat çox axtarır\n\nTikTok: ABŞ-da \"Azerbaijan\" axtarışı son 6 ayda 3 qatdan çox, \"Caucasus\" axtarışı isə 73 qat artıb.\n\n#azerbaijan heşteqi 4,8 milyon, #baku 4,5 milyon paylaşımı birləşdirir. #travelazerbaijan ilə paylaşımlar bir ildə 80% çoxalıb.\n\nDekabrın əvvəlində TikTok və Azərbaycan Turizm Bürosu ölkəni xaricdə tanıtmaq üçün memorandum imzalayıb.\n\n📩 Bunu səyahəti sevən dostuna göndər.\n\nXaricdən dostun gəlsə, hara aparardın? 1 – Bakı, 2 – regionlar 👇 Yadda saxla və paylaş.\n\n#tiktok #turizm #azerbaycan #bakı\n\nMənbə: TikTok\nVideo: Mixkit\nFoto: TikTok",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-18/06-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-18/06-reel.jpg",
+  "publish_at": "2026-12-18T16:30:00+04:00",
   "status": "pending"
  }
 ]
