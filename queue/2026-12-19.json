@@ -54,5 +54,38 @@
   ],
   "publish_at": "2026-12-19T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-19-11r",
+  "type": "reel",
+  "exp": "D12-T39,D11-T37,D11-T38,D8-T32,D7-T27,D6-T26,T28,T29,T30,D3-T14",
+  "caption": "10 ayda 195 ölkədən 2 milyon qonaq\n\nAzərbaycana gələn turistlər: 2026-nın 10 ayında 195 ölkədən 2,08 mln xarici qonaq gəlib, ötən ildən 4,2% az.\n\nAvropa İttifaqından gələnlər 9,9%, MDB-dən 5,5% artıb. Körfəz ölkələrindən axın isə 31,5% azalıb.\n\nQonaqların 46%-i Rusiya və Türkiyədəndir. Rəqəmlər Dövlət Statistika Komitəsinindir, noyabr hələ açıqlanmayıb.\n\n📩 Bunu turizmdə işləyən dostuna göndər.\n\nSiz xaricə Bakıdan nə göstərərdiniz? 👇 Yadda saxla və paylaş.\n\n#turizm #bakı #azerbaycan #turist\n\nMənbə: APA, AzerNews (Dövlət Statistika Komitəsi)\nVideo: Mixkit\nFotolar: Avisadehh (CC0); xiquinhosilva (CC BY 4.0); İhsan Deniz Kılıçoğlu (CC BY-SA 3.0); Adam Moreira (AEMoreira042281) (CC BY-SA 4.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-19/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-19/11-reel.jpg",
+  "publish_at": "2026-12-19T18:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-19-12r",
+  "type": "reel",
+  "exp": "D5-T24,D11-T37,D11-T38,D8-T32,D7-T27,D6-T26,T28,T30,D3-T14",
+  "caption": "ChatGPT kameradan baxıb danışır\n\nChatGPT səsli rejim artıq kameradan görür: OpenAI 18 dekabrda GPT-Live-1.2 modelini təqdim etdi.\n\nKameraya əşya, yazı və ya ekranı göstərib cavabı səslə almaq olur. Canlı video iOS və Android-də pullu planlardadır, pulsuz istifadəçilər yüngül Quip versiyasını alır.\n\n15 yeni səs əlavə olunub, türkcə də var: cəmi 41 səs, 11 dil.\n\n📩 Bunu ChatGPT işlədən dostuna göndər.\n\nBakıda ChatGPT-yə kamerada nə göstərərdin? 1 — menyu, 2 — dərs tapşırığı 👇 Yadda saxla və paylaş.\n\n#chatgpt #openai #süniintellekt #azerbaycan\n\nMənbə: OpenAI, Engadget\nVideo: Mixkit\nFotolar: NeONBRAND neonbrand (CC0); FlippyFlink, 彭嘉傑 (CC BY-SA 4.0); Pang Ka Kit (CC BY-SA 3.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-19/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-19/12-reel.jpg",
+  "publish_at": "2026-12-19T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-19-14",
+  "type": "story",
+  "exp": "D3-T14,T30",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-19/14-story.jpg"
+  ],
+  "publish_at": "2026-12-19T21:45:00+04:00",
+  "status": "pending"
  }
 ]
