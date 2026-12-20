@@ -55,5 +55,38 @@
   ],
   "publish_at": "2026-12-20T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-20-11r",
+  "type": "reel",
+  "exp": "D12-T39,D11-T37,D11-T38,D8-T32,D7-T27,D6-T26,D5-T25,T28,T29,T30,D3-T14",
+  "caption": "Bakı tələbə reytinqində 22 pillə qalxdı\n\nBakı QS tələbə şəhərləri reytinqində 150 şəhər arasında 95-ci yerdədir, bir ildə 22 pillə qalxıb.\n\nRegionda ən yaxşı nəticə Bakınındır: Astana 119-cu, Bişkek 137-ci, Daşkənd 146-cı yerdədir.\n\nReytinq universitetlərə, məzunların işinə, xərclərə və əcnəbi tələbə sayına baxır. Bakı yüksəlir, amma hələ siyahının ikinci yarısındadır.\n\n📩 Bunu universitet seçən dostuna göndər.\n\nSiz xaricə Bakıdan nə göstərərdiniz? 👇 Yadda saxla və paylaş.\n\n#bakı #azerbaycan #tələbə #universitet\n\nMənbə: APA, Caspian Post, AZƏRTAC (QS)\nFotolar: Francisco Anzola (CC BY 3.0); Dr. Marcus Gossler, Albert Bergonzo (CC BY-SA 3.0); Xoncha (CC BY-SA 4.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-20/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-20/11-reel.jpg",
+  "publish_at": "2026-12-20T18:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-20-12r",
+  "type": "reel",
+  "exp": "D5-T24,D11-T37,D11-T38,D8-T32,D7-T27,D6-T26,D5-T25,D3-T16,T28,T30,D3-T14",
+  "caption": "Fortnite hədiyyəsi gəlmədi, pul geri qaytarılır\n\nFortnite x Palworld ləğv olundu: Epic Games vəd etdiyi Depresso geyimini verə bilmədi.\n\nPalworld 15 dekabrda Epic Games Store-a gəlmişdi, 3 gün sonra mağazadan götürüldü. Epic: \"Bizim tərəfdə nəsə səhv getdi\".\n\nEpic-də oyunu alanların pulu tam qaytarılır, oyun isə onlarda pulsuz qalır. Steam və konsol alıcılarına aid deyil.\n\n📩 Bunu Fortnite oynayan dostuna göndər.\n\nBakıda Fortnite-a ayda neçə manat xərcləyirsən? Rəqəm yaz 👇 Yadda saxla və paylaş.\n\n#fortnite #palworld #epicgames #bakı\n\nMənbə: Kotaku, Dexerto (Epic Games)\nFotolar: Brian Wong (CC BY-SA 2.0); Sonson2 (CC BY-SA 4.0); SankalpSasnur (CC0); Shixart1985 (CC BY 2.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-20/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-20/12-reel.jpg",
+  "publish_at": "2026-12-20T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-20-14",
+  "type": "story",
+  "exp": "D3-T14,T30",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-20/14-story.jpg"
+  ],
+  "publish_at": "2026-12-20T21:45:00+04:00",
+  "status": "pending"
  }
 ]
