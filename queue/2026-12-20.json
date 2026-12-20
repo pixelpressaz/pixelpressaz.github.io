@@ -1,0 +1,53 @@
+[
+ {
+  "id": "2026-12-20-01",
+  "type": "carousel",
+  "alt": "Qarlı dağ yolunda maşın: bayramda rayona səfər, yol polisinin tövsiyələri, dağlıq ərazilərdə -15 dərəcə şaxta və buz bağlamış yollar.",
+  "exp": "D9-T33,D3-T20,D3-T21,D11-T37,D5-T25,D6-T26,D7-T27,T28,T29,T30,D8-T32,D3-T14",
+  "caption": "Bayramda rayona səfər, yol polisi, buz bağlamış yollar: yola çıxmazdan əvvəl bu 3 addımı yadda saxla 🚗\n\nYol polisi səfərə çıxan sürücüləri nasaz maşınla və yorğun halda yola çıxmamağa çağırıb. Proqnoza görə yüksək dağlıq ərazilərdə gecə şaxta -15 dərəcəyədək olur, bəzi dağ yollarında gecə və səhər buz bağlaya bilər.\n\n📩 Bunu maşınla rayona gedən dostuna göndər.\n\nBayramda neçə km yol gedəcəksiniz? Rəqəm yazın 👇\n\n#yolpolisi #qış #yeniil #azerbaycan\n\nMənbə: Aqreqator.az, Operativ Media (Baş Dövlət Yol Polisi İdarəsi), Milli Hidrometeorologiya Xidməti\nFotolar: George Chernilevsky (Public domain); Angie (CC BY 2.0); Khagani Hasanov1988 (CC BY-SA 3.0); Edmund Shaw (CC BY-SA 2.0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-20/01-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-20/01-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-20/01-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-20/01-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-20/01-5.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-20/01-6.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-20/01-7.jpg"
+  ],
+  "publish_at": "2026-12-20T10:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-20-04",
+  "type": "story",
+  "exp": "D3-T14,T30",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-20/04-story.jpg"
+  ],
+  "publish_at": "2026-12-20T11:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-20-02r",
+  "type": "reel",
+  "exp": "D13-T40,D10-T34,D11-T37,D11-T38,D3-T13,D3-T15,D3-T16,D5-T25,D6-T26,D7-T27,T28,T29,T30,D8-T32,D3-T14",
+  "caption": "Bakı vs Dünya #5: 5 km taksi 8 manat\n\nBakıda taksi, 5 km: standart tariflə təxminən 8 manat, Berlində isə 33 manat.\n\nNumbeo-nun dekabr 2026 məlumatına görə 5 km-lik gediş Tbilisidə 8,57, Dubayda 11,21, Moskvada 12,25, Parisdə 17,22 manata bərabərdir. Almatıda isə taksi bizdən ucuzdur: 7,02 manat.\n\nHesab: minmə haqqı + 5 km. Tətbiqlə sifariş qiymətləri vaxta və sıxlığa görə fərqlənə bilər.\n\n📩 Bunu hər gün taksiyə minən dostuna göndər.\n\n5 km taksiyə neçə manat normaldır? Rəqəm yazın 👇 Yadda saxla və paylaş.\n\n#bakıtaksi #taksi #bakı #azerbaycan\n\nMənbə: Numbeo\nFotolar: Interfase, PattayaPatrol (CC BY-SA 4.0); Jörg Zägel, Imre Solt (CC BY-SA 3.0); Ishai Parasol (CC BY-SA 2.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-20/02-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-20/02-reel.jpg",
+  "publish_at": "2026-12-20T13:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-20-05",
+  "type": "story",
+  "exp": "D3-T14,T30",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-20/05-story.jpg"
+  ],
+  "publish_at": "2026-12-20T15:30:00+04:00",
+  "status": "pending"
+ }
+]
