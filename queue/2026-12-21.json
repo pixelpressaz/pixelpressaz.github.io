@@ -57,5 +57,38 @@
   ],
   "publish_at": "2026-12-21T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-21-11r",
+  "type": "reel",
+  "exp": "D12-T39,D11-T37,D11-T38,D8-T32,D7-T27,D6-T26,D5-T25,D3-T16,T28,T29,T30,D3-T14",
+  "caption": "Biznesdə süni intellekt: Azərbaycan 3-cü\n\nBiznesdə süni intellekt reytinqi: Azərbaycan DCO hesabatında 72 balla 3-cü yerdədir.\n\nÖndə yalnız Norveç (74) və ABŞ (73) var, Çin 70 balla Azərbaycandan sonra gəlir. Orta göstərici 48 baldır.\n\nAmma neçə ölkənin sıralandığı və balın necə hesablandığı xəbərlərdə açıqlanmayıb.\n\n📩 Bunu biznesi olan dostuna göndər.\n\nSiz xaricə Bakıdan nə göstərərdiniz? 👇 Yadda saxla və paylaş.\n\n#azerbaycan #bakı #süniintellekt #biznes\n\nMənbə: Trend, 1news.az (DCO)\nFotolar: Dan Lundberg (CC BY-SA 2.0); Frokor, İhsan Deniz Kılıçoğlu (CC BY-SA 3.0); Presidential Press and Information Office (CC BY 4.0); Ahl Baku (CC BY-SA 4.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-21/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-21/11-reel.jpg",
+  "publish_at": "2026-12-21T18:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-21-12r",
+  "type": "reel",
+  "exp": "D5-T24,D11-T37,D11-T38,D8-T32,D7-T27,D6-T26,D5-T25,D3-T16,D3-T22,T28,T29,T30,D3-T14",
+  "caption": "Steam-də yeni oyunlara vaxt qalmadı\n\nSteam Replay 2026: oyunçular vaxtlarının yalnız 10%-ni bu il çıxan oyunlara verib.\n\n8 yaşdan böyük oyunların payı 40%-dən 46%-ə qalxıb. Orta oyunçu il ərzində cəmi 4 oyun açıb.\n\nBu pay göstəricisidir: yeni oyunlara saat azalmaya da bilər. Amma köhnə sevimlilər hələ də liderdir.\n\n📩 Bunu oyun oynayan dostuna göndər.\n\nBakıda sən bu il ən çox nəyi oynadın: 1 yeni oyun, 2 köhnə oyun? 👇 Yadda saxla və paylaş.\n\n#steam #oyun #gaming #bakı\n\nMənbə: Eurogamer, ShiftDelete, Pro-gamer (Valve, Steam Replay)\nFotolar: MoreThanTech (CC BY 3.0); Wikimedia Commons, Evan-Amos (CC BY-SA 3.0); Kurt Kaiser (CC0); KK IN HK (CC BY-SA 4.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-21/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-21/12-reel.jpg",
+  "publish_at": "2026-12-21T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-21-14",
+  "type": "story",
+  "exp": "D3-T14,T30",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-21/14-story.jpg"
+  ],
+  "publish_at": "2026-12-21T21:45:00+04:00",
+  "status": "pending"
  }
 ]
