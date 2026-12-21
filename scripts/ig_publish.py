@@ -143,6 +143,20 @@ def wait_finished(base, cid, limit=180):
         time.sleep(5)
 
 
+def create_collab(base, uid, params, item):
+    """T41 (Dəli olsun D14): queue item "collab": ["handle", ...] -> collaborators on the container.
+    If the API refuses it, the post goes out without collaborators ("collab refused" in the log)."""
+    collab = [h.lstrip("@") for h in (item.get("collab") or []) if h]
+    if collab:
+        try:
+            c = call("POST", f"{base}/{uid}/media", dict(params, collaborators=json.dumps(collab[:3])))
+            print(f"  collab container created ({len(collab[:3])} collaborator(s))")
+            return c
+        except RuntimeError as e:
+            print(f"  collab refused, retrying without: {str(e)[:120]}")
+    return call("POST", f"{base}/{uid}/media", params)
+
+
 def publish(base, uid, item):
     kind = item.get("type", "carousel")
     if kind == "story":
@@ -164,7 +178,7 @@ def publish(base, uid, item):
             except RuntimeError as e:
                 print(f"  trial refused, retrying without: {str(e)[:120]}")
         if c is None:
-            c = call("POST", f"{base}/{uid}/media", params)
+            c = create_collab(base, uid, params, item)
         wait_finished(base, c["id"], limit=480)
         if DRY:
             print(f"  DRY_RUN: reel container {c['id']} FINISHED, not published")
@@ -186,8 +200,7 @@ def publish(base, uid, item):
         children.append(c["id"])
     for cid in children:
         wait_finished(base, cid)
-    car = call("POST", f"{base}/{uid}/media",
-               {"media_type": "CAROUSEL", "children": ",".join(children), "caption": item["caption"]})
+    car = create_collab(base, uid, {"media_type": "CAROUSEL", "children": ",".join(children), "caption": item["caption"]}, item)
     wait_finished(base, car["id"])
     if DRY:
         print(f"  DRY_RUN: carousel container {car['id']} FINISHED, not published")
