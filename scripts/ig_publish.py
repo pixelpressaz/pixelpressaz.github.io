@@ -177,6 +177,12 @@ def publish(base, uid, item):
                 print("  trial reel container created")
             except RuntimeError as e:
                 print(f"  trial refused, retrying without: {str(e)[:120]}")
+        if c is None and item.get("audio_name"):  # T43: name the original audio so its page leads back to the series
+            try:
+                c = create_collab(base, uid, dict(params, audio_name=item["audio_name"][:60]), item)
+                print("  audio_name set")
+            except RuntimeError as e:
+                print(f"  audio_name refused, retrying without: {str(e)[:120]}")
         if c is None:
             c = create_collab(base, uid, params, item)
         wait_finished(base, c["id"], limit=480)
