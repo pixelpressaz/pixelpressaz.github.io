@@ -56,5 +56,40 @@
   ],
   "publish_at": "2026-12-22T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-22-11r",
+  "type": "reel",
+  "exp": "D12-T39,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "audio_name": "PİKSEL xəbər",
+  "caption": "TasteAtlas: Azərbaycan mətbəxi 65-ci yerdə\n\nTasteAtlas reytinqi: Azərbaycan mətbəxi dünyanın 100 mətbəxi arasında 65-ci yerdədir.\n\nLülə kabab, şah plov və qutab 4,3 balla ən yaxşı qiymət alan yeməklərimizdir. Liderlik İtaliyadadır, Türkiyə 4-cü, Gürcüstan 17-ci.\n\nReytinq istifadəçi səsləri ilə qurulur: kim çox səs verirsə, onun yeməyi yuxarı qalxır.\n\n📩 Bunu xaricdə yaşayan dostuna göndər.\n\nXarici qonağa ilk nəyi yedizdirərdiniz: 1 şah plov, 2 qutab, 3 lülə? 👇 Yadda saxla və paylaş.\n\n#azerbaycan #bakı #azərbaycanmətbəxi #şahplov\n\nMənbə: Trend, Sfera.az, Musavat (TasteAtlas)\nFotolar: Asif Masimov (masimovasif.net) (CC BY-SA 4.0); Interfase (CC BY-SA 3.0); Zahoor Ahmad Reshi (CC0); FotoDawg, Shixart1985 (CC BY 2.0); Francisco Anzola (CC BY 3.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-22/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-22/11-reel.jpg",
+  "publish_at": "2026-12-22T18:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-22-12r",
+  "type": "reel",
+  "exp": "D5-T24,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "audio_name": "PİKSEL · Günün trendi",
+  "caption": "AMD nəhəng Sİ-ni bir çipdə işlətdi\n\nAMD nəhəng süni intellekt modelini serversiz, bir masaüstü çipdə işlədib.\n\nDeepSeek V4.1 Flash 763 mlrd parametrlidir, 135 GB-ı SSD-də saxlanılıb. Sürət saniyədə 32 tokenə çatıb.\n\nAmma bu ilkin testdir və belə kompüter təxminən 7 300 dollardır.\n\n📩 Bunu proqramçı dostuna göndər.\n\nBakıda evdə öz Sİ-niz üçün 7 300 $ verərdiniz? 1 hə, 2 yox 👇 Yadda saxla və paylaş.\n\n#amd #süniintellekt #texnologiya #bakı\n\nMənbə: Tom's Hardware, Hardware Busters (AMD)\nFotolar: DrHughManning (CC BY-SA 4.0); Georg Slickers (CC BY-SA 3.0); Derrick Coetzee, SankalpSasnur (CC0); Mnicolois (CC BY 4.0); Faber (CC BY-SA 2.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-22/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-22/12-reel.jpg",
+  "publish_at": "2026-12-22T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-22-14",
+  "type": "story",
+  "exp": "T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-22/14-story.jpg"
+  ],
+  "publish_at": "2026-12-22T21:45:00+04:00",
+  "status": "pending"
  }
 ]
