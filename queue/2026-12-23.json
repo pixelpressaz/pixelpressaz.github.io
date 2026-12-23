@@ -1,0 +1,54 @@
+[
+ {
+  "id": "2026-12-23-01",
+  "type": "carousel",
+  "alt": "Bazarda tərəvəz və ət piştaxtası: Yeni il süfrəsi qiymətləri, soğan 1,19 manat, sümüklü mal əti 17,96 manat, toyuq əti 6,40 manat, Azərbaycan, noyabr 2026.",
+  "exp": "D9-T33,D3-T20,D11-T37,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "caption": "Yeni il süfrəsi qiymətləri: mal əti, soğan, kartof və qoz bir ildə bahalaşıb 🛒\n\nDSK məlumatına görə noyabrda sümüklü mal əti 17,96 manat, soğan 1,19 manat olub. Soğan bir ildə 67,6% bahalaşıb. Banan, limon və kərə yağı isə bir qədər ucuzlaşıb.\n\nBazara getməzdən əvvəl siyahı yazmaq və qiymətləri müqayisə etmək büdcəni qoruyur.\n\n📩 Bunu bazarlıq edən anana göndər.\n\nYeni il süfrəsinə neçə manat xərcləyəcəksiniz? Rəqəm yazın 👇\n\n#yeniil #qiymətlər #bazar #azerbaycan\n\nMənbə: Ain.az (Banker.az, Oxu.az), DSK\nFotolar: Asif Masimov (masimovasif.net), Timothy A. Gonsalves (CC BY-SA 4.0); Jonathan Thacker (CC BY-SA 2.0); Francisco Anzola (CC BY 3.0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-23/01-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-23/01-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-23/01-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-23/01-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-23/01-5.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-23/01-6.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-23/01-7.jpg"
+  ],
+  "publish_at": "2026-12-23T10:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-23-04",
+  "type": "story",
+  "exp": "T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-23/04-story.jpg"
+  ],
+  "publish_at": "2026-12-23T11:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-23-02r",
+  "type": "reel",
+  "exp": "D13-T40,D10-T34,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26",
+  "audio_name": "PİKSEL · Bakı vs Dünya",
+  "caption": "Bakı vs Dünya #8: kofe Tokiodan bahadır\n\nBakıda bir fincan kapuçino orta hesabla 6,21 manat, Nyu-Yorkda isə 11,53 manatdır.\n\nNumbeo-nun dekabr 2026 məlumatına görə Tokioda kofe 5,92 manatdır, yəni Bakıdan ucuzdur. Berlində fərq cəmi 76 qəpikdir: 6,97 manat.\n\nHər gün bir fincan alan ayda təxminən 186 manat xərcləyir.\n\n📩 Bunu kofesiz yaşaya bilməyən dostuna göndər.\n\nSiz bir fincan kofeyə neçə manat verirsiniz? Rəqəm yazın 👇 Yadda saxla və paylaş.\n\n#kofe #bakı #azerbaycan #bakıvsdünya\n\nMənbə: Numbeo\nFotolar: Francisco Anzola (CC BY 3.0); Christian David (CC BY-SA 4.0); Andreas Bunen, Jörg Zägel (CC BY-SA 3.0); Ishai Parasol (CC BY-SA 2.0) / Wikimedia Commons",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-23/02-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-23/02-reel.jpg",
+  "publish_at": "2026-12-23T13:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-23-05",
+  "type": "story",
+  "exp": "T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-23/05-story.jpg"
+  ],
+  "publish_at": "2026-12-23T15:30:00+04:00",
+  "status": "pending"
+ }
+]
