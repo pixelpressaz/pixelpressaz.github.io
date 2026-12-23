@@ -82,8 +82,10 @@
   "video": "https://pixelpressaz.github.io/ig/2026-12-23/12-reel-v2.mp4",
   "cover": "https://pixelpressaz.github.io/ig/2026-12-23/12-reel.jpg",
   "publish_at": "2026-12-23T20:30:00+04:00",
-  "status": "pending",
-  "exp": "D5-T24,D11-T36,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25"
+  "status": "published",
+  "exp": "D5-T24,D11-T36,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "ig_media_id": "18096510818294871",
+  "published_at": "2026-12-23T20:36:30+04:00"
  },
  {
   "id": "2026-12-23-14",
