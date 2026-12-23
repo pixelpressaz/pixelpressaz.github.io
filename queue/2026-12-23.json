@@ -95,7 +95,9 @@
    "https://pixelpressaz.github.io/ig/2026-12-23/14-story.jpg"
   ],
   "publish_at": "2026-12-23T21:45:00+04:00",
-  "status": "pending",
-  "exp": "T30,D6-T26"
+  "status": "published",
+  "exp": "T30,D6-T26",
+  "ig_media_id": "18083116898738103",
+  "published_at": "2026-12-23T22:35:55+04:00"
  }
 ]
