@@ -55,5 +55,40 @@
   ],
   "publish_at": "2026-12-25T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-25-11r",
+  "type": "reel",
+  "exp": "D11-T37,D11-T38,T12,D15-T43,D8-T32,D7-T27,D6-T26,T28,T29,T30,D3-T14",
+  "audio_name": "PİKSEL xəbər",
+  "caption": "Sumqayıt qatarı gündə 47 dəfə gedəcək\n\nHəftənin 5 rəqəmi: Sumqayıt qatarı, qaz limiti, köhnə maşınlar, tələbə krediti və minimum maaş.\n\n28 dekabrdan Bakı–Xırdalan–Sumqayıt qatarları iş günlərində 32 yox, 47 dəfə gedəcək. İki ildə 45 760 köhnə maşın utilizasiyaya verilib.\n\nSmart kartlı sayğaclarda qaz limiti 1 yanvar gecəsi yenilənir, yaxşı oxuyan məzunların isə 1,13 mln manat tələbə krediti borcu bağışlanıb.\n\n📩 Bunu Sumqayıtda yaşayan dostuna göndər.\n\nBu 5 rəqəmdən hansı sənə ən lazımlı oldu? 1-dən 5-ə rəqəm yaz 👇 Yadda saxla və paylaş.\n\n#azərbaycan #bakı #həftənin5rəqəmi #sumqayıt\n\nMənbə: Report, APA, Oxu.az (ADY, Azəriqaz, TTKF)\nVideo: Mixkit\nFotolar: W.carter, Lisafern (CC0); Ym1965, Dr. Marcus Gossler (CC BY-SA 3.0); Riley (CC BY 2.0); Radosław Botev (CC BY 3.0) / Wikimedia Commons\nMusiqi: Grieg — Peer Gynt: Səhər (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-25/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-25/11-reel.jpg",
+  "publish_at": "2026-12-25T19:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-25-12r",
+  "type": "reel",
+  "exp": "D5-T24,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "audio_name": "PİKSEL · Günün trendi",
+  "caption": "400 robot gecə-gündüz qab yuyur\n\nFigure şirkəti 400 humanoid robotu bir binada gecə-gündüz qab yumağa qoyub.\n\nHər robot 5 dəqiqədən bir uğurlu və uğursuz cəhdlərini göndərir, şirkət süni intellekti öyrədib yeni versiyanı bütün robotlara qaytarır.\n\nMəqsəd ev robotlarıdır, amma qiymət və uğur faizi hələ açıqlanmayıb.\n\n📩 Bunu ev işindən yorulan dostuna göndər.\n\nBakıda qab yuyan robot olsa, neçə manata alardın? Rəqəm yaz 👇 Yadda saxla və paylaş.\n\n#robot #süniintellekt #figure #azerbaycan\n\nMənbə: Figure, TechTimes, The AI Insider\nFotolar: Jiuguang Wang (CC BY-SA 3.0); Oleg Yunakov (CC BY-SA 4.0); Historyofspiders, www.Pixel.la Free Stock Photos (CC0) / Wikimedia Commons\nMusiqi: Mendelssohn — Hebrid adaları (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-25/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-25/12-reel.jpg",
+  "publish_at": "2026-12-25T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-25-14",
+  "type": "story",
+  "exp": "T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-25/14-story.jpg"
+  ],
+  "publish_at": "2026-12-25T21:45:00+04:00",
+  "status": "pending"
  }
 ]
