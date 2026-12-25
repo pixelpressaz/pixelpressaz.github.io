@@ -1,0 +1,53 @@
+[
+ {
+  "id": "2026-12-25-01",
+  "type": "carousel",
+  "alt": "Bank kartı və telefonda köçürmə: bayramda karta pul qəbul limiti gündə 5 dəfə, ayda 20 000 manat, göndərməyə limit yoxdur, Azərbaycan banklar.",
+  "exp": "D9-T33,D4-T20,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "caption": "Bank kartı limiti: karta pul köçürmə bayramda da gündə 5 dəfə, ayda 20 000 manat qəbul ilə məhdudlaşır 💳\n\nAzərbaycan Banklar Assosiasiyası bildirib ki, göndərməyə limit yoxdur: kartdan-karta, POS, QR-kod və onlayn ödəniş sərbəstdir. Limit yalnız qəbula aiddir və hər kart üzrə ayrıca hesablanır. Daha çox lazımdırsa, banka müraciət edib limiti dəyişdirmək olar.\n\nBayram köçürmələrini əvvəlcədən planla.\n\nSiz bayramda karta neçə köçürmə gözləyirsiniz? Rəqəm yazın 👇\n\n#bankkartı #kartlimiti #pulköçürmə #azerbaycan\n\nMənbə: APA, Trend\nFotolar: Shixart1985 (CC BY 2.0); VulcanSphere (CC BY 4.0); ThomasYehYeh (CC BY-SA 4.0); Ka Kit Pang (CC BY 3.0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-25/01-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-25/01-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-25/01-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-25/01-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-25/01-5.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-25/01-6.jpg"
+  ],
+  "publish_at": "2026-12-25T10:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-25-04",
+  "type": "story",
+  "exp": "T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-25/04-story.jpg"
+  ],
+  "publish_at": "2026-12-25T11:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-25-02r",
+  "type": "reel",
+  "exp": "D13-T40,D10-T34,D11-T37,D11-T38,D15-T43,U-musiqi,T28,T29,T30,D8-T32,D7-T27,D6-T26",
+  "audio_name": "PİKSEL · Bakı vs Dünya",
+  "caption": "Bakı vs Dünya #10: iPhone 1,5 qat baha\n\nBakıda iPhone 17 256 GB 2 399,99 manata, ABŞ-da Apple-ın saytında 929 dollara (1 579 manat) satılır.\n\nDubayda eyni model 1 758, Almaniyada 1 996, Britaniyada 1 952 manatdır: hamısı Bakıdan ucuzdur. Türkiyədə isə qiymət 99 999 lirə, yəni təxminən 3 290 manatdır, Bakıdan 890 manat baha.\n\nQiymətlər 25 dekabr 2026 tarixinə aiddir, AMB məzənnəsi ilə öz hesabımızdır. Bakıda bu qiymət endirimlidir, əvvəl 2 899,99 manat idi.\n\n📩 Bunu iPhone almaq istəyən dostuna göndər.\n\nSiz iPhone 17 üçün neçə manat verərdiniz? Rəqəm yazın 👇 Yadda saxla və paylaş.\n\n#iphone17 #iphone #bakı #azerbaycan\n\nMənbə: apple.com, İrşad, AMB\nVideo: Mixkit\nFotolar: Xoncha, Christian David, Ivan2010 (CC BY-SA 4.0); Imre Solt, Jörg Zägel (CC BY-SA 3.0); Hakan Sarıtaş (CC BY 2.0) / Wikimedia Commons\nMusiqi: Smetana — Vltava (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-25/02-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-25/02-reel.jpg",
+  "publish_at": "2026-12-25T13:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-25-05",
+  "type": "story",
+  "exp": "T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-25/05-story.jpg"
+  ],
+  "publish_at": "2026-12-25T15:30:00+04:00",
+  "status": "pending"
+ }
+]
