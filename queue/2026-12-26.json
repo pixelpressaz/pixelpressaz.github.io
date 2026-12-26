@@ -56,5 +56,40 @@
   ],
   "publish_at": "2026-12-26T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-26-11r",
+  "type": "reel",
+  "exp": "D12-T39,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "audio_name": "PİKSEL xəbər",
+  "caption": "196 ölkə arasında süni intellektdə 69-cuyuq\n\nOxford Insights-ın 2026 reytinqi: Azərbaycan hökumətin süni intellektə hazırlığında 196 ölkə arasında 69-cudur.\n\nOnlayn dövlət xidmətlərində 98,75 balla çox güclüyük, amma Sİ üçün hesablama gücündə cəmi 5,42 bal var.\n\nQazaxıstan, Türkiyə və Özbəkistan bizdən öndədir, Gürcüstan isə 95-cidir.\n\n📩 Bunu IT-də işləyən dostuna göndər.\n\nGələn il neçənci olacağıq? Rəqəm yaz 👇 Yadda saxla və paylaş.\n\n#azerbaycan #süniintellekt #reytinq #bakı\n\nMənbə: Oxford Insights, Report\nFotolar: Avisadehh, Nikolamikovic82, chaitawat (CC0); Faber, Alexis Lê-Quôc (CC BY-SA 2.0); 彭嘉傑 (CC BY-SA 4.0) / Wikimedia Commons\nMusiqi: Mendelssohn — İtalyan simfoniyası, II (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-26/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-26/11-reel.jpg",
+  "publish_at": "2026-12-26T18:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-26-12r",
+  "type": "reel",
+  "exp": "D5-T24,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25,T22",
+  "audio_name": "PİKSEL · Günün trendi",
+  "caption": "Notepad da abunə istəyir\n\nMicrosoft Windows 11-də Notepad və Paint-in süni intellekt alətlərini Microsoft 365 abunəsinə bağlayıb.\n\nNotepad-da 7 yazı aləti və Paint-də şəkil yaradan Image Creator yalnız abunəçilərə işləyir: ayda 9,99 $, təxminən 17 ₼.\n\nYazmaq, çəkmək, Paint-də fonu kəsmək isə pulsuz qalır. Microsoft hələ rəsmi açıqlama verməyib.\n\n📩 Bunu kompüterdə işləyən dostuna göndər.\n\nBakıda Notepad-da Sİ üçün ayda neçə manat verərdin? Rəqəm yaz 👇 Yadda saxla və paylaş.\n\n#microsoft #windows11 #süniintellekt #azerbaycan\n\nMənbə: Tom's Hardware, Windows Latest, Neoteo\nFotolar: JClausius (CC BY-SA 3.0); Alexander-design, www.Pixel.la Free Stock Photos (CC0); KK IN HK, Colin (CC BY-SA 4.0); Shixart1985 (CC BY 2.0) / Wikimedia Commons\nMusiqi: Mendelssohn — Hebrid adaları (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-26/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-26/12-reel.jpg",
+  "publish_at": "2026-12-26T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-26-14",
+  "type": "story",
+  "exp": "T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-26/14-story.jpg"
+  ],
+  "publish_at": "2026-12-26T21:45:00+04:00",
+  "status": "pending"
  }
 ]
