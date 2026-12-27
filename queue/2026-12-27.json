@@ -56,5 +56,40 @@
   ],
   "publish_at": "2026-12-27T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-27-11r",
+  "type": "reel",
+  "exp": "D12-T39,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "audio_name": "PİKSEL xəbər",
+  "caption": "Paxlava UNESCO siyahısına düşdü\n\nUNESCO paxlava bişirmə sənətini dünya qeyri-maddi irs siyahısına daxil edib. Namizədliyi Azərbaycan və Türkiyə birgə verib.\n\nEyni sessiyada 8 ölkənin ortaq irsi olan keçəçilik də siyahıya düşüb. UNESCO saytında artıq 26 elementimiz var: muğam, xalça, tar, dolma və başqaları.\n\nMüqayisə üçün: Türkiyədə 36, İranda 30, Gürcüstanda 5 element var.\n\n📩 Bunu xaricdə yaşayan dostuna göndər.\n\nNövbəti UNESCO-ya nə getsin: 1) Şəki halvası, 2) şəkərbura? 👇 Yadda saxla və paylaş.\n\n#azerbaycan #paxlava #unesco #bakı\n\nMənbə: UNESCO, APA, Report\nFotolar: Interfase (CC BY-SA 3.0); Interfase, Xoncha, Diego Delso (CC BY-SA 4.0); Radosław Botev (CC BY 3.0) / Wikimedia Commons\nMusiqi: Borodin — Orta Asiya çöllərində (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-27/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-27/11-reel.jpg",
+  "publish_at": "2026-12-27T18:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-27-12r",
+  "type": "reel",
+  "exp": "D5-T24,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25,T22",
+  "audio_name": "PİKSEL · Günün trendi",
+  "caption": "Kawasaki robot-insanlara inanmır\n\nKawasaki Heavy Industries-in rəhbəri robot-insanları kütləvi istehsal üçün demək olar ki, mənasız adlandırıb. Onun sözlərinə görə, bir işə görə düzəldilmiş maşın hər şeyi bacaran robotdan yaxşıdır.\n\nCounterpoint Research-ə görə, 2026-nın ilk yarısında 22 mindən çox robot-insan göndərilib, amma cəmi 13%-i zavoda gedib.\n\nKawasaki isə gəmi gövdəsində qaynaq edən 4 ayaqlı maqnitli robotu 2028-də satmağı planlaşdırır.\n\n📩 Bunu mühəndis dostuna göndər.\n\nBakıda robot-insan zavodda nə vaxt işləyəcək? İl yaz 👇 Yadda saxla və paylaş.\n\n#kawasaki #robot #süniintellekt #azerbaycan\n\nMənbə: Financial Times, Counterpoint Research, Startup Fortune\nFotolar: Oleg Yunakov, Shipspotter Stahl (CC BY-SA 4.0); Jiuguang Wang, Homoatrox (CC BY-SA 3.0); Marek Ślusarczyk (Tupungato) Photo portfolio (CC BY 3.0) / Wikimedia Commons\nMusiqi: Smetana — Vltava (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-27/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-27/12-reel.jpg",
+  "publish_at": "2026-12-27T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-27-14",
+  "type": "story",
+  "exp": "T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-27/14-story.jpg"
+  ],
+  "publish_at": "2026-12-27T21:45:00+04:00",
+  "status": "pending"
  }
 ]
