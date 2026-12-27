@@ -1,0 +1,54 @@
+[
+ {
+  "id": "2026-12-27-01",
+  "type": "carousel",
+  "alt": "Mətbəxdə qaz plitəsinin mavi alovu: qaz limiti 1 yanvarda yenilənir, Azəriqaz smart kartlı sayğac, 1 200 kubmetrədək qaz 12,5 qəpik.",
+  "exp": "D9-T33,D4-T20,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "caption": "Qaz limiti və smart kartlı sayğac: Azəriqaz bildirib ki, limitlər 31 dekabrdan 1 yanvara keçən gecə yenilənəcək 🔥\n\nYanvarın 1-dən ildə 1 200 kubmetrədək qazın hər kubmetri yenə 12,5 qəpik olacaq. Mexaniki sayğaclarda limit bayramdan sonrakı ilk iş günü yenilənir. Abonentlərin yarısı bu il 1 200 kubmetr həddini keçməyib, 12%-i isə 30 qəpiklik pilləyə çıxıb.\n\n📩 Bunu qaz pulunu ödəyən valideynlərinə göndər.\n\nSizin evdə ildə neçə kubmetr qaz gedir? Rəqəm yazın 👇\n\n#qazlimiti #azəriqaz #kommunal #azerbaycan\n\nMənbə: Axar.az (Azəriqaz), Aqreqator.az, Tarif Şurası\nFotolar: Ivan Radic (CC BY 2.0); Sgridò, Grendelkhan, Jukka Isokoski (CC BY-SA 3.0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-27/01-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-27/01-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-27/01-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-27/01-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-27/01-5.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-27/01-6.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-27/01-7.jpg"
+  ],
+  "publish_at": "2026-12-27T10:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-27-04",
+  "type": "story",
+  "exp": "T30,D6-T26,D9-T33",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-27/04-story.jpg"
+  ],
+  "publish_at": "2026-12-27T11:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-27-02r",
+  "type": "reel",
+  "exp": "D13-T40,D10-T34,D11-T37,D11-T38,D15-T43,U-sarah-ses,T28,T29,T30,D8-T32,D7-T27,D6-T26",
+  "audio_name": "PİKSEL · Bakı vs Dünya",
+  "caption": "Bakı vs Dünya #12: minimum maaş kimdə çox?\n\nAzərbaycanda minimum aylıq əməkhaqqı 1 yanvar 2027-dən 500 manat olur (indi 400 manatdır).\n\n2027 üçün minimum maaş Türkiyədə 42 966 lirə (təxminən 1 414 manat), Rusiyada 28 935 rubl (599 manat), Qazaxıstanda 110 000 tenge (411 manat) təsdiqlənib. Almaniyada saatlıq 14,60 avro: həftədə 40 saatla ayda təxminən 4 604 manat. Gürcüstanda özəl sektor üçün rəsmi minimum hələ də 20 laridir.\n\nHamısı ümumi məbləğdir (tutulmalardan əvvəl). Çevirmə AMB-nin 25 dekabr 2026 məzənnəsi ilə öz hesabımızdır.\n\n📩 Bunu minimum maaşla işləyən dostuna göndər.\n\nSizcə minimum maaş neçə manat olmalıdır? Rəqəm yazın 👇 Yadda saxla və paylaş.\n\n#minimummaaş #bakıvsdünya #əməkhaqqı #azerbaycan\n\nMənbə: Report.az, Türkiyə Əmək və Sosial Təminat Nazirliyi, Rusiya federal qanunu, PwC Kazakhstan, Almaniya hökuməti, AMB\nFotolar: Diego Delso, Eli Beckman (CC BY-SA 4.0); Hakan Sarıtaş (CC BY 2.0); Bradmoscu (CC BY-SA 3.0); Nikolamikovic82, falco (CC0) / Wikimedia Commons\nMusiqi: Grieg — Peer Gynt: Səhər (Musopen, ictimai mülkiyyət)\nSəs: ElevenLabs (elevenlabs.io)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-27/02-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-27/02-reel.jpg",
+  "publish_at": "2026-12-27T13:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-27-05",
+  "type": "story",
+  "exp": "T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-27/05-story.jpg"
+  ],
+  "publish_at": "2026-12-27T15:30:00+04:00",
+  "status": "pending"
+ }
+]
