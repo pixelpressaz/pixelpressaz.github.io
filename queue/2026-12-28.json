@@ -58,5 +58,40 @@
   ],
   "publish_at": "2026-12-28T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-28-11r",
+  "type": "reel",
+  "exp": "D21-T44,D12-T39,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "audio_name": "PİKSEL xəbər",
+  "caption": "Rusiyalılar Yeni ilə Bakını seçir\n\nRusiyalı turistlərin Yeni il tətilinə Azərbaycanda otel və mənzil bronu 22% artıb. Ostrovok servisinə görə, bu, xarici ölkələr arasında ən böyük artımdır.\n\nOzon Travel 31 dekabr-10 yanvar üçün Azərbaycana təxminən 2 qat çox aviabilet satıldığını yazır. Kupibilet-ə görə, yanvar biletlərində Bakı Phuket, Banqkok və İstanbulla birlikdə ilk 4-lükdədir.\n\nBunlar bron şirkətlərinin datasıdır, rəsmi statistika deyil.\n\n📩 Bunu turizmdə işləyən dostuna göndər.\n\nQonağı ilk hara aparardınız: 1) İçərişəhər, 2) Dənizkənarı park? 👇 Yadda saxla və paylaş.\n\n#azerbaycan #bakı #turizm #yeniil\n\nMənbə: Ostrovok, Ozon Travel, Kupibilet (TASS, Media.az, Vestnik Kavkaza)\nFotolar: Rosendahl (Public domain); B&WDIA, JIP, Xoncha, Diego Delso (CC BY-SA 4.0) / Wikimedia Commons\nMusiqi: Mendelssohn — İtalyan simfoniyası, II (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-28/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-28/11-reel.jpg",
+  "publish_at": "2026-12-28T18:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-28-12r",
+  "type": "reel",
+  "exp": "D21-T44,D5-T24,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25,T22",
+  "audio_name": "PİKSEL · Günün trendi",
+  "caption": "TikTok sahibinin serial tətbiqi partladı\n\nTikTok-un sahibi ByteDance-in mini-serial tətbiqi PineDrama yanvardan bəri 144 mln dəfə yüklənib. Sensor Tower-ə görə, hər ay 50 mln nəfər ona baxır.\n\nBölümlər 1-3 dəqiqəlikdir və telefon üçün şaquli çəkilir. Tətbiq pulsuzdur, pulu reklamdan qazanır.\n\nOktyabrda 100 mln yükləmə var idi: cəmi 2 ayda daha 44 mln əlavə olunub.\n\n📩 Bunu serial sevən dostuna göndər.\n\nBakıda 2 dəqiqəlik seriala baxardınız: 1) hə, 2) yox? 👇 Yadda saxla və paylaş.\n\n#tiktok #bytedance #serial #azerbaycan\n\nMənbə: The Information, Sensor Tower, Jiemian\nFotolar: NeONBRAND neonbrand (CC0); 彭嘉傑, EvanProdromou (CC BY-SA 4.0); Ka Kit Pang (CC BY 3.0) / Wikimedia Commons\nMusiqi: Mendelssohn — Hebrid adaları (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-28/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-28/12-reel.jpg",
+  "publish_at": "2026-12-28T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-28-14",
+  "type": "story",
+  "exp": "T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-28/14-story.jpg"
+  ],
+  "publish_at": "2026-12-28T21:45:00+04:00",
+  "status": "pending"
  }
 ]
