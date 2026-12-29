@@ -1,0 +1,54 @@
+[
+ {
+  "id": "2026-12-29-01",
+  "type": "carousel",
+  "alt": "Bakı metrosunda qatar: Yeni il gecəsi metro saat 02:00-dək açıqdır, Bakı avtobusları 01:30-dək işləyir, avtovağzallar gücləndirilmiş rejimdə.",
+  "exp": "D21-T44,D9-T33,D4-T20,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "caption": "Bakı metro və avtobus Yeni il gecəsi: stansiyalar saat 02:00-dək, avtobuslar 01:30-dək açıqdır 🚇\n\n31 dekabr axşamından Qırmızı xətdə qatarlar 2 dəqiqədən bir gələcək, 1-3 yanvarda interval 3 dəqiqə olacaq. Rayona gedənlər üçün avtovağzallar 29 dekabrdan 5 yanvaradək gücləndirilmiş rejimdə işləyir, bileti biletim.az saytından almaq olar.\n\n📩 Bunu Yeni ili mərkəzdə qarşılayan dostuna göndər.\n\nYeni il gecəsi evə saat neçədə qayıdacaqsınız? Rəqəm yazın 👇\n\n#bakımetro #yeniil #avtobus #bakı\n\nMənbə: Bakı Metropoliteni, AYNA, Trend, Aqreqator.az\nFotolar: Press centre of President of Azerbaijan, Presidential Press and Information Office of Azerb (CC BY 4.0); Adam Jones (CC BY-SA 2.0); Xoncha (CC BY-SA 4.0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-29/01-1.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-29/01-2.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-29/01-3.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-29/01-4.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-29/01-5.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-29/01-6.jpg",
+   "https://pixelpressaz.github.io/ig/2026-12-29/01-7.jpg"
+  ],
+  "publish_at": "2026-12-29T10:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-29-04",
+  "type": "story",
+  "exp": "T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-29/04-story.jpg"
+  ],
+  "publish_at": "2026-12-29T11:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-29-02r",
+  "type": "reel",
+  "exp": "D21-T44,D13-T40,D10-T34,D11-T37,D11-T38,D15-T43,U-sarah-ses,T28,T29,T30,D8-T32,D7-T27,D6-T26",
+  "audio_name": "PİKSEL · Bakı vs Dünya",
+  "caption": "Bakı vs Dünya #14: işıq haradan ucuzdur?\n\nAzərbaycanda evdə ayda 200 kVt·saatadək elektrikin hər kilovat-saatı 8,4 qəpikdir, Almaniyada isə orta qiymət təxminən 68 qəpikdir.\n\nAlmatıda ilk pillə 34,28 tenge (0,13 manat), Tbilisidə 20 tetri (0,13 manat), Moskvada qaz plitəli evlərdə 8,90 rubl (0,18 manat) edir. Bakıda ayda 200 kVt·saat işlədən ailə 1 manat sabit ödənişlə birlikdə 17,80 manat verir.\n\nÇevirmə AMB-nin 29 dekabrda qüvvədə olan məzənnəsi ilə öz hesabımızdır. Almaniya üçün ölkə üzrə orta qiymət götürülüb.\n\n📩 Bunu işıq pulunu ödəyən valideynlərinə göndər.\n\nSizin evdə ayda neçə manat işıq pulu gəlir? Rəqəm yazın 👇 Yadda saxla və paylaş.\n\n#işıqpulu #elektrik #bakıvsdünya #bakı\n\nMənbə: Tarif Şurası (Azərenerji), GNERC (JAMnews), Bes.media, msk1.ru, BDEW, AMB\nFotolar: Diego Delso (CC BY-SA 4.0); Jörg Zägel, Antti Leppänen, MyName (Bradmoscu, Zuzu (CC BY-SA 3.0); falco (CC0) / Wikimedia Commons\nMusiqi: Grieg — Peer Gynt: Səhər (Musopen, ictimai mülkiyyət)\nSəs: ElevenLabs (elevenlabs.io)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-29/02-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-29/02-reel.jpg",
+  "publish_at": "2026-12-29T13:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-29-05",
+  "type": "story",
+  "exp": "T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-29/05-story.jpg"
+  ],
+  "publish_at": "2026-12-29T15:30:00+04:00",
+  "status": "pending"
+ }
+]
