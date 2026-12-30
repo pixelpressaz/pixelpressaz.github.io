@@ -56,5 +56,40 @@
   ],
   "publish_at": "2026-12-30T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-30-11r",
+  "type": "reel",
+  "exp": "D21-T44,D12-T39,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "audio_name": "PİKSEL xəbər",
+  "caption": "UFC Las-Veqası azərbaycanlıya tapşırdı\n\nUFC 27 fevralda Las-Veqasda keçiriləcək turnirin baş döyüşünə azərbaycanlı Rafael Fiziyevi qoyub. Rəqibi argentinalı Esteban Riboviçdir (17 qələbə, 3 məğlubiyyət).\n\nFiziyev üçün bu, ardıcıl ikinci baş döyüşdür: iyunda Bakıdakı UFC gecəsində o, Manuel Torresi texniki nokautla udmuşdu.\n\nLas-Veqasla Bakı arasında 12 saat fərq var, ona görə döyüş Bakıda 28 fevral səhərinə düşəcək.\n\n📩 Bunu UFC izləyən dostuna göndər.\n\nKim qalib gələcək: 1) Fiziyev, 2) Riboviç? 👇 Yadda saxla və paylaş.\n\n#ufc #rafaelfiziyev #mma #azerbaycan\n\nMənbə: MMA Fighting, BoxingNews, AzerNews\nFotolar: Carlos Pacheco (CC BY-SA 2.0); Clément Bardot, I would appreciate being notified if you use my wo (CC BY-SA 3.0); Danielaarceo123 (CC BY-SA 4.0) / Wikimedia Commons\nMusiqi: Mendelssohn — İtalyan simfoniyası, II (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-30/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-30/11-reel.jpg",
+  "publish_at": "2026-12-30T18:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-30-12r",
+  "type": "reel",
+  "exp": "D21-T44,D5-T24,D11-T37,D11-T38,D15-T43,T28,T30,D8-T32,D7-T27,D6-T26,D5-T25,T22",
+  "audio_name": "PİKSEL · Samsung",
+  "caption": "Qulaqlığın eşitmə cihazına çevrildi\n\nSamsung ABŞ-da Galaxy Buds4 Pro və Buds3 Pro qulaqlıqlarını eşitmə cihazına çevirən yeniləmə buraxdı. Funksiyaya FDA icazə verib.\n\nQulaqlıq əvvəlcə 5 dəqiqəlik eşitmə testi edir, sonra səsi sənin eşitməyinə görə gücləndirir. Ətrafda səs 80 desibeli keçəndə isə onu 20 desibelədək azaldır.\n\nHələlik yalnız ABŞ-da və Android 17 olan Galaxy telefonlarla işləyir.\n\n📩 Bunu eşitməsi zəifləyən yaxınına göndər.\n\nBakıda olsa, valideyninə belə qulaqlıq alardın: 1) hə, 2) yox? 👇 Yadda saxla və paylaş.\n\n#samsung #galaxybuds #eşitmə #azerbaycan\n\nMənbə: Samsung Newsroom, GSMArena, 9to5Google\nFotolar: Melissa Ursula Dawn Goldsmith, Dinkun Chen (CC BY-SA 4.0); Pang Ka Kit, Sun Ladder, Mariordo Mario Roberto Duran Ortiz/Leticia Ferreir (CC BY-SA 3.0) / Wikimedia Commons\nMusiqi: Mendelssohn — Hebrid adaları (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-30/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-30/12-reel.jpg",
+  "publish_at": "2026-12-30T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-30-14",
+  "type": "story",
+  "exp": "T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-30/14-story.jpg"
+  ],
+  "publish_at": "2026-12-30T21:45:00+04:00",
+  "status": "pending"
  }
 ]
