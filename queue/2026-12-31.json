@@ -56,5 +56,40 @@
   ],
   "publish_at": "2026-12-31T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-31-11r",
+  "type": "reel",
+  "exp": "D24-T39,D24-T44,D21-T44,D12-T39,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "audio_name": "PİKSEL xəbər",
+  "caption": "Azərbaycan peyki 36 ölkəyə xidmət satır\n\nAzərkosmos 2026-nın 11 ayında 36 ölkədən 95-ə yaxın şirkətə 23,9 milyon dollarlıq peyk rabitəsi xidməti satıb. Bu, ötən ilə görə 45,7% çoxdur.\n\nƏn çox ödəyənlər Böyük Britaniya, Lüksemburq, Türkiyə, Pakistan və Misirdir.\n\nAmma ölkə sayı 5 azalıb, ixracın gəlirdəki payı isə 66%-dən 60%-ə düşüb.\n\n📩 Bunu texnologiya sevən dostuna göndər.\n\nSizcə 2027-də neçə ölkə olacaq? Rəqəm yazın 👇 Yadda saxla və paylaş.\n\n#azərkosmos #peyk #kosmos #azerbaycan\n\nMənbə: Report.az, AzerNews (İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi)\nFotolar: Bernt Rostad (CC BY 2.0); NASA/JPL (Public domain); Bidgee (CC BY-SA 2.5); M. Lewinsky (CC BY 4.0); User:Colin and Kim Hansen (CC BY-SA 4.0) / Wikimedia Commons\nMusiqi: Grieg — Peer Gynt: Səhər (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-31/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-31/11-reel.jpg",
+  "publish_at": "2026-12-31T18:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-31-12r",
+  "type": "reel",
+  "exp": "D24-T24,D24-T43,D24-T44,D21-T44,D5-T24,D11-T37,D11-T38,D15-T43,T28,T30,D8-T32,D7-T27,D6-T26,D5-T25,T22",
+  "audio_name": "PİKSEL · PlayStation",
+  "caption": "PlayStation datanı süni intellektə verir\n\nSony PlayStation məxfilik siyasətini yeniləyib: şirkət oyunçuların şəxsi məlumatlarından süni intellekt öyrətmək üçün istifadə edə bilər.\n\nQayda 29 sentyabrdan qüvvədədir, oyunçulara isə məktub Milad ərəfəsində gəlib. Sİ-dən imtina üçün ayrıca düymə yoxdur.\n\nAyarlarda konsol məlumatını məhdudlaşdırmaq və səs çatı yazısını söndürmək mümkündür.\n\n📩 Bunu PlayStation oynayan dostuna göndər.\n\nBakıda oynayanlar, Sony-yə datanı verərdiniz: 1) hə, 2) yox? 👇 Yadda saxla və paylaş.\n\n#playstation #sony #süniintellekt #azerbaycan\n\nMənbə: The Verge, PC Gamer, MakeUseOf\nFotolar: Sonson2, Zvsmedia (CC BY-SA 4.0); BigDumbDinosaur, representing BCS Technology Limit (CC BY-SA 3.0); Faber, Alexis Lê-Quôc (CC BY-SA 2.0) / Wikimedia Commons\nMusiqi: Brahms — 3-cü simfoniya, III (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2026-12-31/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2026-12-31/12-reel.jpg",
+  "publish_at": "2026-12-31T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-31-14",
+  "type": "story",
+  "exp": "D24-T44,T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2026-12-31/14-story.jpg"
+  ],
+  "publish_at": "2026-12-31T21:45:00+04:00",
+  "status": "pending"
  }
 ]
