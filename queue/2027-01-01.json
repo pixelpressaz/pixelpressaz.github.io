@@ -56,5 +56,40 @@
   ],
   "publish_at": "2027-01-01T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2027-01-01-11r",
+  "type": "reel",
+  "exp": "D25-T12,D25-T44,D11-T37,D11-T38,T12,D15-T43,D8-T32,D7-T27,D6-T26,T28,T29,T30,D3-T14",
+  "audio_name": "PİKSEL xəbər",
+  "caption": "15 yaşlı şahmatçı dünyada 9-cu oldu\n\nHəftənin 5 rəqəmi: şahmat, boks, orta ömür, balıq qiyməti və 2027-nin iş günləri.\n\n15 yaşlı Xaqan Əhməd dünya rapid çempionatında 160-cı başlayıb 9-cu oldu, Sübhan Mamedov Avropanın ilin ən yaxşı boksçusu seçildi.\n\nAzərbaycanda orta ömür 74,9 ildir, skumbriya 13 manata qalxıb, 2027-də isə 241 iş günü var.\n\n📩 Bunu idmansevər dostuna göndər.\n\nBu 5 rəqəmdən hansı səni təəccübləndirdi? 1-dən 5-ə rəqəm yaz 👇 Yadda saxla və paylaş.\n\n#azərbaycan #bakı #həftənin5rəqəmi #şahmat\n\nMənbə: Report.az, Oxu.az, Ain.az, FIDE, Worldometer, sosial.gov.az\nVideo: Mixkit\nFotolar: Wilfredor (CC0); guaca, Wikimedia Commons (CC BY-SA 3.0); Carlos Pacheco (CC BY-SA 2.0); Radosław Botev (CC BY 3.0); Hannahdownes (CC BY-SA 4.0) / Wikimedia Commons\nMusiqi: Smetana — Vltava (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2027-01-01/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2027-01-01/11-reel.jpg",
+  "publish_at": "2027-01-01T19:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2027-01-01-12r",
+  "type": "reel",
+  "exp": "D25-T24,D25-T43,D25-T44,D21-T44,D5-T24,D11-T37,D11-T38,D15-T43,T28,T30,D8-T32,D7-T27,D6-T26,D5-T25,T22",
+  "audio_name": "PİKSEL · Tesla",
+  "caption": "Tesla robotları pultsuz futbol oynadı\n\nTesla Optimus Gen 3 humanoid robotunu göstərdi: iki robot bir-birinə qarşı futbol oynayır.\n\nVideoda robotlar divan daşıyır, rəfdən meyvə yığır. Tesla deyir ki, hamısı pultsuz, robotun öz kameraları ilə edilib.\n\nBu iddia müstəqil yoxlanılmayıb, robot satışda deyil, qiyməti də açıqlanmayıb.\n\n📩 Bunu futbolsevər dostuna göndər.\n\nBakıda belə robot satılsa, evə alardın? 1) hə, 2) yox 👇 Yadda saxla və paylaş.\n\n#tesla #optimus #robot #azerbaycan\n\nMənbə: Forbes, Teslarati, The National, Gizmodo\nFotolar: Jiuguang Wang, BigDumbDinosaur, representing BCS Technology Limit, Downtowngal (CC BY-SA 3.0); Santeri Viinamäki (CC BY-SA 4.0); Bericht (CC0) / Wikimedia Commons\nMusiqi: Mendelssohn — İtalyan simfoniyası, II (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2027-01-01/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2027-01-01/12-reel.jpg",
+  "publish_at": "2027-01-01T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2027-01-01-14",
+  "type": "story",
+  "exp": "D25-T44,T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2027-01-01/14-story.jpg"
+  ],
+  "publish_at": "2027-01-01T21:45:00+04:00",
+  "status": "pending"
  }
 ]
