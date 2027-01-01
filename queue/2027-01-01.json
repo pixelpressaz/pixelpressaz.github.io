@@ -55,7 +55,9 @@
    "https://pixelpressaz.github.io/ig/2027-01-01/05-story.jpg"
   ],
   "publish_at": "2027-01-01T15:30:00+04:00",
-  "status": "pending"
+  "status": "published",
+  "ig_media_id": "18378572878213783",
+  "published_at": "2027-01-01T15:35:53+04:00"
  },
  {
   "id": "2027-01-01-11r",
