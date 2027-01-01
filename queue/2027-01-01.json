@@ -1,0 +1,54 @@
+[
+ {
+  "id": "2027-01-01-01",
+  "type": "carousel",
+  "alt": "Bank binası və valyuta lövhəsi: bayramda 31 dekabr - 4 yanvar 12 bankın 92 nöqtəsi, Azərpoçtun 66 şöbəsi və 11 valyuta məntəqəsi işləyir.",
+  "exp": "D25-T33,D25-T44,D21-T44,D9-T33,D4-T20,T19,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "caption": "Bayramda bank və valyuta: 31 dekabr - 4 yanvar 12 bankın 92 satış nöqtəsi və Azərpoçtun 66 şöbəsi açıqdır 🏦\n\nMərkəzi Bankın məlumatına görə, 11 valyuta mübadiləsi məntəqəsi də işləyir, 12 nöqtə isə 24 saat açıqdır. Ünvan və saatlar AMB-nin saytındakı siyahılardadır. Yeni iliniz mübarək! 🎄\n\n📩 Bunu xaricdən qonaq gələn dostuna göndər.\n\nBayramda nə ilə ödəyirsiniz: 1 kart, 2 nağd? 👇\n\n#bank #valyuta #azərpoçt #azerbaycan\n\nMənbə: Report.az (AMB)\nFotolar: Shixart1985 (CC BY 2.0); 彭嘉傑 (CC BY-SA 4.0); Sun Ladder (CC BY-SA 3.0); Bericht (CC0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2027-01-01/01-1.jpg",
+   "https://pixelpressaz.github.io/ig/2027-01-01/01-2.jpg",
+   "https://pixelpressaz.github.io/ig/2027-01-01/01-3.jpg",
+   "https://pixelpressaz.github.io/ig/2027-01-01/01-4.jpg",
+   "https://pixelpressaz.github.io/ig/2027-01-01/01-5.jpg",
+   "https://pixelpressaz.github.io/ig/2027-01-01/01-6.jpg",
+   "https://pixelpressaz.github.io/ig/2027-01-01/01-7.jpg"
+  ],
+  "publish_at": "2027-01-01T10:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2027-01-01-04",
+  "type": "story",
+  "exp": "D25-T44,T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2027-01-01/04-story.jpg"
+  ],
+  "publish_at": "2027-01-01T11:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2027-01-01-02r",
+  "type": "reel",
+  "exp": "D25-T40,D25-T44,D21-T44,D13-T40,D10-T34,D11-T37,D11-T38,D15-T43,U-sarah-ses,T28,T29,T30,D8-T32,D7-T27,D6-T26",
+  "audio_name": "PİKSEL · Bakı vs Dünya",
+  "caption": "Bakı vs Dünya #17: süd harada ucuzdur?\n\nBakıda 1 litr süd orta hesabla 2,83 manatdır, Berlində isə 2,15 manat: Bakıda təxminən 32% baha.\n\nParisdə eyni süd 2,60 manat, Moskvada 2,20 manat, İstanbulda 2,01 manat edir. Tbilisidə isə 3,83 manatla Bakıdan bahadır. Bakıda qiymət 2,19-3,00 manat arasındadır.\n\nQiymətlər Numbeo-dandır (31 dekabr 2026), manata çevirmə AMB-nin 30 dekabr bülleteni ilə öz hesabımızdır.\n\n📩 Bunu hər gün market alan dostuna göndər.\n\nSiz 1 litr südə neçə manat verirsiniz? Rəqəm yazın 👇 Yadda saxla və paylaş.\n\n#süd #qiymətlər #bakıvsdünya #bakı\n\nMənbə: Numbeo, AMB\nFotolar: Diego Delso (CC BY-SA 4.0); Jörg Zägel, MyName (Bradmoscu, User:Thbz (CC BY-SA 3.0); falco (CC0); Hakan Sarıtaş (CC BY 2.0) / Wikimedia Commons\nMusiqi: Grieg — Peer Gynt: Səhər (Musopen, ictimai mülkiyyət)\nSəs: ElevenLabs (elevenlabs.io)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2027-01-01/02-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2027-01-01/02-reel.jpg",
+  "publish_at": "2027-01-01T13:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2027-01-01-05",
+  "type": "story",
+  "exp": "D25-T44,T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2027-01-01/05-story.jpg"
+  ],
+  "publish_at": "2027-01-01T15:30:00+04:00",
+  "status": "pending"
+ }
+]
