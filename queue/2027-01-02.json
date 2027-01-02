@@ -1,0 +1,54 @@
+[
+ {
+  "id": "2027-01-02-01",
+  "type": "carousel",
+  "alt": "Bakı metrosu qatarı: 5 yanvardan metro və ekoloji avtobus 70 qəpik, dizel avtobus 60 qəpik, Bakı–Sumqayıt 90 qəpik, ayda 30,8 manat.",
+  "exp": "D26-T33,D26-T20,D26-T44,D21-T44,D9-T33,D4-T20,T19,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "caption": "Bakı metro və avtobus gediş haqqı: 5 yanvardan metro 70 qəpik olur 🚇\n\nEkoloji təmiz avtobuslarda da gediş 70 qəpik, dizel avtobuslarda 60 qəpik, Bakı–Sumqayıt marşrutlarında 90 qəpikdir. Gündə 2 dəfə metroya minən ayda 30,8 manat verəcək.\n\nAylıq abunəlik sistemi də nəzərdə tutulur, qiyməti hələ açıqlanmayıb.\n\n📩 Bunu hər gün metroya minən dostuna göndər.\n\nAyda nəqliyyata neçə manat verirsiniz? Rəqəm yazın 👇\n\n#bakımetrosu #gedişhaqqı #avtobus #bakı\n\nMənbə: Report.az, Oxu.az, APA\nFotolar: Adam Jones (CC BY-SA 2.0); JIP, Panek (CC BY-SA 4.0) / Wikimedia Commons",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2027-01-02/01-1.jpg",
+   "https://pixelpressaz.github.io/ig/2027-01-02/01-2.jpg",
+   "https://pixelpressaz.github.io/ig/2027-01-02/01-3.jpg",
+   "https://pixelpressaz.github.io/ig/2027-01-02/01-4.jpg",
+   "https://pixelpressaz.github.io/ig/2027-01-02/01-5.jpg",
+   "https://pixelpressaz.github.io/ig/2027-01-02/01-6.jpg",
+   "https://pixelpressaz.github.io/ig/2027-01-02/01-7.jpg"
+  ],
+  "publish_at": "2027-01-02T10:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2027-01-02-04",
+  "type": "story",
+  "exp": "D26-T44,T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2027-01-02/04-story.jpg"
+  ],
+  "publish_at": "2027-01-02T11:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2027-01-02-02r",
+  "type": "reel",
+  "exp": "D26-T40,D26-T44,D21-T44,D13-T40,D10-T34,D11-T37,D11-T38,D15-T43,D11-T36,U-sarah-ses,T28,T29,T30,D8-T32,D7-T27,D6-T26",
+  "audio_name": "PİKSEL · Bakı vs Dünya",
+  "caption": "Bakı vs Dünya #18: yumurta harada ucuzdur?\n\nBakıda 12 iri yumurta orta hesabla 3,04 manatdır, Berlində isə 6,99 manat: 2,3 qat baha.\n\nParisdə eyni yumurta 6,11 manat, Tbilisidə 4,80 manat, İstanbulda 3,54 manat, Moskvada 3,25 manat edir. Müqayisə etdiyimiz 6 şəhər arasında Bakı ən ucuzudur. Bakıda qiymət 2,04-4,80 manat arasındadır.\n\nQiymətlər Numbeo-dandır (31 dekabr 2026 - 1 yanvar 2027), manata çevirmə AMB-nin 30 dekabr bülleteni ilə öz hesabımızdır.\n\n📩 Bunu hər gün market alan dostuna göndər.\n\nSiz 10 yumurtaya neçə manat verirsiniz? Rəqəm yazın 👇 Yadda saxla və paylaş.\n\n#yumurta #qiymətlər #bakıvsdünya #bakı\n\nMənbə: Numbeo, AMB\nFotolar: Diego Delso (CC BY-SA 4.0); Jörg Zägel, MyName (Bradmoscu, User:Thbz (CC BY-SA 3.0); falco (CC0); Hakan Sarıtaş (CC BY 2.0) / Wikimedia Commons\nMusiqi: Borodin — Orta Asiya çöllərində (Musopen, ictimai mülkiyyət)\nSəs: ElevenLabs (elevenlabs.io)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2027-01-02/02-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2027-01-02/02-reel.jpg",
+  "publish_at": "2027-01-02T13:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2027-01-02-05",
+  "type": "story",
+  "exp": "D26-T44,T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2027-01-02/05-story.jpg"
+  ],
+  "publish_at": "2027-01-02T15:30:00+04:00",
+  "status": "pending"
+ }
+]
