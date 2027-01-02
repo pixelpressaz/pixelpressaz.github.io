@@ -56,5 +56,40 @@
   ],
   "publish_at": "2027-01-02T15:30:00+04:00",
   "status": "pending"
+ },
+ {
+  "id": "2027-01-02-11r",
+  "type": "reel",
+  "exp": "D26-T39,D26-T44,D21-T44,D12-T39,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25",
+  "audio_name": "PİKSEL xəbər",
+  "caption": "AZAL xarici reyslərdə regionda birincidir\n\nAZAL Mərkəzi Avrasiyada ən çox xarici reys edən aviaşirkətdir: həftədə 241 reys.\n\nCEBA regionun 11 aeroportunun yanvar cədvəlini sayıb. Air Astana 202, Uzbekistan Airways 188 reysla arxadadır, Turkish Airlines regionda 146 reys edir.\n\nBunlar planlı reyslərdir: uçuşdan əvvəl statusu yoxlamaq lazımdır.\n\n📩 Bunu tez-tez uçan dostuna göndər.\n\nSən ildə neçə dəfə təyyarəyə minirsən? Rəqəm yazın 👇 Yadda saxla və paylaş.\n\n#azal #aviareys #bakı #azerbaycan\n\nMənbə: Report.az, 1news.az (Central Eurasia Business Advisory)\nFotolar: Rosendahl (Public domain); Marek Ślusarczyk (Tupungato) Photo portfolio (CC BY 3.0); Andrew Heneen, Alexander Baxevanis (CC BY 4.0); Korky50 (CC BY-SA 3.0) / Wikimedia Commons\nMusiqi: Mendelssohn — Hebrid adaları (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2027-01-02/11-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2027-01-02/11-reel.jpg",
+  "publish_at": "2027-01-02T18:00:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2027-01-02-12r",
+  "type": "reel",
+  "exp": "D26-T24,D26-T43,D26-T44,D21-T44,D5-T24,D11-T37,D11-T38,D15-T43,T28,T29,T30,D8-T32,D7-T27,D6-T26,D5-T25,T22",
+  "audio_name": "PİKSEL · Google",
+  "caption": "Google Pixel 11 birdən bahalaşdı\n\nGoogle 1 yanvarda ABŞ-da Pixel 11 qiymətlərini elan etmədən qaldırdı.\n\nPixel 11 Pro 1 TB 1 449 $-dan 1 799 $-a, Pro 256 GB 1 099 $-dan 1 199 $-a qalxıb. 11 versiyadan 9-u bahalaşıb.\n\nSadə Pixel 11 isə 899 $ qalıb. Google səbəbi açıqlamayıb.\n\n📩 Bunu telefon almaq istəyən dostuna göndər.\n\nBakıda telefona ən çox neçə manat verərdin? Rəqəm yazın 👇 Yadda saxla və paylaş.\n\n#google #pixel #telefon #bakı\n\nMənbə: 9to5Google, The Verge, Tech Bytes\nFotolar: Seawhelan, 彭嘉傑, PattayaPatrol (CC BY-SA 4.0); Ka Kit Pang (CC BY 3.0) / Wikimedia Commons\nMusiqi: Brahms — 3-cü simfoniya, III (Musopen, ictimai mülkiyyət)",
+  "images": [],
+  "video": "https://pixelpressaz.github.io/ig/2027-01-02/12-reel.mp4",
+  "cover": "https://pixelpressaz.github.io/ig/2027-01-02/12-reel.jpg",
+  "publish_at": "2027-01-02T20:30:00+04:00",
+  "status": "pending"
+ },
+ {
+  "id": "2027-01-02-14",
+  "type": "story",
+  "exp": "D26-T44,T30,D6-T26",
+  "caption": "",
+  "images": [
+   "https://pixelpressaz.github.io/ig/2027-01-02/14-story.jpg"
+  ],
+  "publish_at": "2027-01-02T21:45:00+04:00",
+  "status": "pending"
  }
 ]
